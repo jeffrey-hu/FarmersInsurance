@@ -9,7 +9,7 @@
 >
 >   **Left out on purpose:** matching (¶ 51), the ¶ 65(d)(v) methodology request, and water and mold damage. Matching and incidental costs are preserved by one sentence in § V.B.1.
 > - **Count IV is reserved** (§ V.B.4). If Plaintiffs concede it, move the concession to the start of § V.
-> - Everything marked **[verify]** must be checked against the primary source. Quotes from *Rymer* and *Jamestown Villas* were checked against the slip opinions on 12/10, but reporter pin cites are still needed. Statutory text is quoted as pleaded in Compl. ¶ 60; check it against the current statute.
+> - **Citations verified 12/13/2026** against the opinions, statutes, and rules; see `Citation_Verification_2026-12-13.md` in this folder.
 > - **Added 12/12 (MCRO research, `LegalReferences/MCRO_FIE_Cases/Analysis_2026-12-12.md`):** *Donnay* (§ V.E.1 reason 1), *Boedigheimer* and *SCSC* (§ V.E.1 reason 4), the *Mork* reasonable-opportunity ground with *Ariel* (§ V.B.3 vacatur), and Defendant's *Guntapalli* petition (§ V.A.3). The *Boedigheimer* quotation was taken from the *Hardy v. FIE* order (Crow Wing 2020), not from the opinion itself; check it against the opinion.
 > - **Added 12/12** from the case research (`OffenseStrategies/Jan6Hearing/Similar_MN_Cases_and_Briefs_2026-12-12.md`): *PSS Properties* (§ V.A), *Herll*, *Clover Leaf*, and *Fenske* (§ V.B.3), and *Grudem* (§ V.E). None of their language has been checked against the opinions yet; read each one before filing. *PSS* is paraphrased, not quoted.
 > - **Not in the brief, for the hearing only:** *Creekwood Rental Townhomes v. Kiln Underwriting* (D. Minn. 2014) refused a second appraisal as a "do-over." If Defendant raises it in reply or at argument: the items there were submitted and not proven; ours were never submitted, and we ask the Court, not a second panel, to decide them. *Bjorklund Cos. v. Auto-Owners* (Minn. App. 2015, unpublished) goes only to vacatur.
@@ -103,7 +103,7 @@ Plaintiffs therefore ask the Court to deny the motion in its entirety, including
 4. If the motion is treated as one for summary judgment, has Defendant, which offers no evidence from anyone with personal knowledge, shown that no genuine issue of material fact exists while discovery remains open? If not, should the motion be denied or continued under Rule 56.04?
 
    *Plaintiffs' answer:* No; the motion should be denied or continued.
-   *Most apposite:* Minn. R. Civ. P. 56.03, 56.04; *Boedigheimer v. Taylor*, 287 Minn. 323, 178 N.W.2d 610 (1970); *Rice v. Perl*, 320 N.W.2d 407 (Minn. 1982).
+   *Most apposite:* Minn. R. Civ. P. 56.03, 56.04; *Boedigheimer v. Taylor*, 178 N.W.2d 610 (Minn. 1970); *Rice v. Perl*, 320 N.W.2d 407 (Minn. 1982).
 
 [Count IV: issue reserved.]
 
@@ -170,9 +170,9 @@ No depositions have been taken. Discovery closes, and expert disclosures are due
 
 ### A. Judgment on the pleadings
 
-On a motion for judgment on the pleadings, the Court takes the complaint's factual allegations as true and draws all inferences in the non-moving party's favor. *Burt v. Rackner, Inc.*, 902 N.W.2d 448, 451 (Minn. 2017) (cited at Def. Mem. 2 n.1, 6). A claim is sufficient "if it is possible on any evidence which might be produced, consistent with the pleader's theory, to grant the relief demanded." *Walsh v. U.S. Bank, N.A.*, 851 N.W.2d 598, 603 (Minn. 2014) [verify pin]. Minnesota does not apply the federal plausibility standard. *Id.*
+On a motion for judgment on the pleadings, the Court takes the complaint's factual allegations as true and draws all inferences in the non-moving party's favor. *Burt v. Rackner, Inc.*, 902 N.W.2d 448, 451 (Minn. 2017) (cited at Def. Mem. 2 n.1, 6). A claim is sufficient "if it is possible on any evidence which might be produced, consistent with the pleader's theory, to grant the relief demanded." *Walsh v. U.S. Bank, N.A.*, 851 N.W.2d 598 (Minn. 2014). Minnesota does not apply the federal plausibility standard. *Id.*
 
-The Court may consider documents the Complaint references. *N. States Power Co. v. Minn. Metro. Council*, 684 N.W.2d 485, 490–91 (Minn. 2004); *In re Hennepin Cnty. 1986 Recycling Bond Litig.*, 540 N.W.2d 494, 497 (Minn. 1995) [verify pins]. The Court may consider what such a document says. But considering a document is not the same as accepting its assertions as true. Where a referenced document, such as Defendant's denial letter and its engineer's conclusions (Def. Ex. C), conflicts with the Complaint, the Complaint's allegations control on this motion. *Burt*, 902 N.W.2d at 451.
+The Court may consider documents the Complaint references. *N. States Power Co. v. Minn. Metro. Council*, 684 N.W.2d 485, 490–91 (Minn. 2004); *In re Hennepin Cnty. 1986 Recycling Bond Litig.*, 540 N.W.2d 494, 497 (Minn. 1995). The Court may consider what such a document says. But considering a document is not the same as accepting its assertions as true. Where a referenced document, such as Defendant's denial letter and its engineer's conclusions (Def. Ex. C), conflicts with the Complaint, the Complaint's allegations control on this motion. *Burt*, 902 N.W.2d at 451.
 
 Plaintiffs rely only on the following:
 - the Complaint;
@@ -187,17 +187,17 @@ Defendant's Exhibits G through L, and paragraphs 8 through 10 of counsel's affid
 
 ### B. Summary judgment, if the motion is converted
 
-The movant bears the initial burden of making a prima facie showing that there is no genuine issue of material fact and that it is entitled to judgment as a matter of law. Minn. R. Civ. P. 56.01, 56.03(a); *Thiele v. Stich*, 425 N.W.2d 580, 583 (Minn. 1988). The Court views the evidence in the light most favorable to the non-moving party. *Fabio v. Bellomo*, 504 N.W.2d 758, 761 (Minn. 1993). Only if the movant makes that showing must the non-moving party present evidence sufficient to permit reasonable persons to draw different conclusions. *DLH, Inc. v. Russ*, 566 N.W.2d 60, 69–71 (Minn. 1997). If the non-moving party shows by affidavit or declaration that it cannot yet present facts essential to its opposition, the Court may deny or defer the motion, or allow time for discovery. Minn. R. Civ. P. 56.04. [Verify all pins and the rule text.]
+The movant bears the initial burden of making a prima facie showing that there is no genuine issue of material fact and that it is entitled to judgment as a matter of law. Minn. R. Civ. P. 56.01, 56.03(a); *Thiele v. Stich*, 425 N.W.2d 580, 583 (Minn. 1988). The Court views the evidence in the light most favorable to the non-moving party. *Fabio v. Bellomo*, 504 N.W.2d 758, 761 (Minn. 1993). Only if the movant makes that showing must the non-moving party present evidence sufficient to permit reasonable persons to draw different conclusions. *DLH, Inc. v. Russ*, 566 N.W.2d 60, 69–71 (Minn. 1997). If the non-moving party shows by affidavit that it cannot yet present facts essential to its opposition, the Court may defer or deny the motion, or allow time for discovery. Minn. R. Civ. P. 56.04. A declaration under Minn. Stat. § 358.116 serves as an affidavit. Minn. Gen. R. Prac. 15.
 
 ## V. ARGUMENT
 
 ### A. The Award did not resolve Plaintiffs' claim "in its entirety."
 
-Defendant's motion depends on the premise that the Award "resolved" Plaintiffs' claim in its entirety. (Def. Mem. 1, 5, 13.) As the party asserting that the Award bars the claim, Defendant must show what the Award decided (Part V.E.1). It has not. Plaintiffs' contract claims do not depend on setting the Award aside; they proceed on the parts of the loss the Award did not decide. (Compl. ¶ 49.) An appraisal award, standing alone, is not a determination of a breach-of-contract claim. *See PSS Props., LLC v. N. Star Mut. Ins. Co.*, 999 N.W.2d 902 (Minn. App. 2023) (holding that obtaining an appraisal award, without more, is not prevailing on a claim against the insurer) [verify pin and wording; the case arose under the interest statute, Minn. Stat. § 60A.0811].
+Defendant's motion depends on the premise that the Award "resolved" Plaintiffs' claim in its entirety. (Def. Mem. 1, 5, 13.) As the party asserting that the Award bars the claim, Defendant must show what the Award decided (Part V.E.1). It has not. Plaintiffs' contract claims do not depend on setting the Award aside; they proceed on the parts of the loss the Award did not decide. (Compl. ¶ 49.) An appraisal award, standing alone, is not a determination of a breach-of-contract claim. *See PSS Props., LLC v. N. Star Mut. Ins. Co.*, 999 N.W.2d 902 (Minn. App. 2023) (holding, under Minn. Stat. § 60A.0811, that obtaining an appraisal award, without more, is not prevailing on a claim against the insurer).
 
 #### 1. The Panel could not decide items that were never submitted to it.
 
-Appraisers determine the "amount of loss" for what the parties submit to them. *Quade v. Secura Ins.*, 814 N.W.2d 703, 706 (Minn. 2012) [verify pin]. Defendant itself describes the Demand as having "identified three items in dispute – Windows, Siding (repaint) and Siding (R&R)." (Def. Mem. 5; see id. at 3; Answer ¶ 30.) Downspouts, deck flashing, and the sliding-door screen were not among them. (Compl. ¶ 49(b).)
+Appraisers determine the "amount of loss" for what the parties submit to them. *Quade v. Secura Ins.*, 814 N.W.2d 703, 706 (Minn. 2012). Defendant itself describes the Demand as having "identified three items in dispute – Windows, Siding (repaint) and Siding (R&R)." (Def. Mem. 5; see id. at 3; Answer ¶ 30.) Downspouts, deck flashing, and the sliding-door screen were not among them. (Compl. ¶ 49(b).)
 
 Defendant also asserts that the Policy "required" Plaintiffs "to identify any issues in dispute." (Def. Mem. 5.) The Policy's appraisal clause contains no such requirement. It provides only that if the parties "fail to agree," "either one may make a written demand for appraisal." (Def. Ex. A at FIE 0030–0031.) Either way, the result is the same: the Panel decided what was submitted to it, and nothing more.
 
@@ -212,7 +212,7 @@ Defendant's engineer photographed dents on each of the unsubmitted components:
 
 #### 2. The Award does not identify or value each item, so it cannot show what it decided.
 
-Minnesota's standard fire policy statute requires the appraisers to "appraise the loss, stating separately actual value and loss to each item." It gives determinative effect to "an award in writing, *so itemized*, of any two." Minn. Stat. § 65A.01, subd. 3 (emphasis added) [verify text]. The Policy clause Defendant quotes says the same thing: the appraisers "will then set the amount of loss or damage, stating separately the actual cash value, the repair or replacement cost and a description of the damage and extent of damage for each item of property." (Def. Mem. 3; Def. Ex. A at FIE 0030–0031.) The Award does not meet that requirement in two ways.
+Minnesota's standard fire policy statute requires the appraisers to "appraise the loss, stating separately actual value and loss to each item." It gives determinative effect to "an award in writing, *so itemized*, of any two." Minn. Stat. § 65A.01, subd. 3 (emphasis added). The Policy clause Defendant quotes says the same thing: the appraisers "will then set the amount of loss or damage, stating separately the actual cash value, the repair or replacement cost and a description of the damage and extent of damage for each item of property." (Def. Mem. 3; Def. Ex. A at FIE 0030–0031.) The Award does not meet that requirement in two ways.
 
 **The siding.** Plaintiffs submitted two siding items: "Siding (repaint)" and "Siding (R&R)." The Award combines them into a single "Siding & Paint" line at $0, with "Hail" in the causation column. (Def. Exs. D, F; Compl. ¶ 61.) Two items went in, and one line came out. That is not "stating separately … each item."
 
@@ -238,7 +238,7 @@ Defendant says Plaintiffs contend the Award binds "only" Defendant. (Def. Mem. 5
 
 #### 3. Coverage questions remain with the Court.
 
-An appraisal panel decides the amount of loss, including its cause. *Quade*, 814 N.W.2d at 706–07 [verify pin]. Coverage is for the Court. Defendant's own authority confirms the limit: the Minnesota Supreme Court held that an appraisal panel lacked authority to decide whether a building was a total loss, because that question falls outside the appraisal process. *Auto-Owners Ins. Co. v. Second Chance Invs., LLC*, 827 N.W.2d 766 (Minn. 2013) [verify pin] (cited at Def. Mem. 12).
+An appraisal panel decides the amount of loss, including its cause. *Quade*, 814 N.W.2d at 706–07. Coverage is for the Court. Defendant's own authority confirms the limit: the Minnesota Supreme Court held that an appraisal panel lacked authority to decide whether a building was a total loss, because that question falls outside the appraisal process. *Auto-Owners Ins. Co. v. Second Chance Invs., LLC*, 827 N.W.2d 766 (Minn. 2013) (cited at Def. Mem. 12).
 
 Defendant has told this Court the same thing in another hail case. Petitioning to appoint an umpire, Defendant stated that the appraisal statute shifts to the panel "the sole issue of the 'amount of loss'" but "does not 'oust the courts of jurisdiction' on legal questions that govern the liability of the insurer." Def.'s Pet. to Appoint an Umpire at 4, *Guntapalli v. Fire Ins. Exch.*, No. 27-CV-21-10137 (Hennepin Cnty. Dist. Ct. Nov. 17, 2021) (Index #9).
 
@@ -250,7 +250,7 @@ The same is true of any other window or item the Panel saw but did not award. If
 
 #### 4. Neither the signature of Plaintiffs' appraiser nor the retainer form changes this.
 
-Defendant repeatedly stresses that "Plaintiffs' own appraiser" signed the Award. (Def. Mem. 4, 5, 11, 13.) The Policy requires each appraiser to be "competent and disinterested, independent." (Def. Ex. A at FIE 0030–0031 [verify wording].) A signature by two members of the Panel fixes the amount of loss for what was submitted. It is not a concession by Plaintiffs that the Award decided anything more. And, taken as true, Plaintiffs did not select their appraiser; he was selected and retained through their contractor. (Compl. ¶ 31.)
+Defendant repeatedly stresses that "Plaintiffs' own appraiser" signed the Award. (Def. Mem. 4, 5, 11, 13.) The Policy requires each appraiser to be "competent and disinterested, independent." (Def. Ex. A at FIE 0031.) A signature by two members of the Panel fixes the amount of loss for what was submitted. It is not a concession by Plaintiffs that the Award decided anything more. And, taken as true, Plaintiffs did not select their appraiser; he was selected and retained through their contractor. (Compl. ¶ 31.)
 
 Defendant also points to the retainer form's statement that "a representative (not the appraiser) will present the claim to the appraisal panel." (Def. Mem. 4; Def. Ex. E.) Whatever role a representative was to play, that form could not relieve the Panel of its duty under the statute and the Policy to state value and loss for each item.
 
@@ -265,12 +265,12 @@ Part V.A disposes of Defendant's only argument against Count I. Count I states a
 
 **The deductible.** Defendant's "no payment" position rests on the Award's figure falling below the $17,720 deductible. (Def. Mem. 1.) That matters only if the Award decided the whole loss. The Complaint alleges that the covered loss exceeds the deductible. That loss includes the unsubmitted components, the windows the Award did not address, and the necessary costs of replacement. (Compl. ¶ 52.) Plaintiffs' sworn proof of loss claimed $310,000. (Compl. ¶ 30.) Whether the loss exceeds the deductible is a question of fact.
 
-**Good faith and fair dealing.** Count I also alleges that Defendant breached the implied covenant of good faith and fair dealing in handling the claim. (Compl. ¶ 53.) Every contract includes that covenant. *In re Hennepin Cnty. 1986 Recycling Bond Litig.*, 540 N.W.2d 494, 502 (Minn. 1995) [verify pin]. Plaintiffs plead it as a contract theory, not as an independent tort. The allegations concern Defendant's conduct, not the amount of loss:
+**Good faith and fair dealing.** Count I also alleges that Defendant breached the implied covenant of good faith and fair dealing in handling the claim. (Compl. ¶ 53.) Every contract includes that covenant. *In re Hennepin Cnty. 1986 Recycling Bond Litig.*, 540 N.W.2d 494, 502 (Minn. 1995). Plaintiffs plead it as a contract theory, not as an independent tort. The allegations concern Defendant's conduct, not the amount of loss:
 - denying the claim on September 3, 2024 on a vendor report that marked every component "Damaged – No," three days before Defendant's own adjuster saw dents on multiple windows;
 - limiting its engineer to "windows only" and then using his report to deny the entire claim; and
 - refusing to review any evidence from Plaintiffs that did not come from an engineer.
 
-(Compl. ¶¶ 15–16, 18, 22(a), 24, 53.) An appraisal panel decides the amount of loss. *Quade*, 814 N.W.2d at 706–07 [verify pin]. It does not decide whether the insurer handled the claim in good faith. So even if the Award had decided every window, this theory would remain. Defendant does not address it.
+(Compl. ¶¶ 15–16, 18, 22(a), 24, 53.) An appraisal panel decides the amount of loss. *Quade*, 814 N.W.2d at 706–07. It does not decide whether the insurer handled the claim in good faith. So even if the Award had decided every window, this theory would remain. Defendant does not address it.
 
 Count I also pleads matching and incidental-cost theories. (Compl. ¶¶ 51–52.) Because Count I states a claim on the grounds above, the Court need not reach them.
 
@@ -300,15 +300,15 @@ Defendant argues only against vacatur.
 
 These questions ask what the Award decided and on what ground. They do not ask the Panel to redo its work.
 
-The Eighth Circuit, applying Minnesota law after *Oliver v. State Farm Fire & Cas. Ins. Co.*, 939 N.W.2d 749 (Minn. 2020), held that a district court "reasonably asked the panel to clarify its decision." The award there was a single figure for "[m]all roof repair" that "left that question open by not specifying what damaged which parts of the mall roof." *Cincinnati Ins. Co. v. Rymer Cos.*, 170 F.4th 1159 (8th Cir. 2026) (slip op. 2, 6) [verify pins]. The same court later explained that "only ambiguous awards require resubmission to the panel." *Jamestown Villas Homeowners Ass'n v. State Farm Fire & Cas. Co.*, No. 25-3154, slip op. 4 (8th Cir. Sept. 4, 2026) [verify]. That award needed no clarification, because its amount fit only one defined scope of repair. *Id.* This Award is the opposite: two undefined codes and one figure, which Defendant itself described three different ways. (Compl. ¶¶ 33, 36.)
+The Eighth Circuit, applying Minnesota law after *Oliver v. State Farm Fire & Cas. Ins. Co.*, 939 N.W.2d 749 (Minn. 2020), held that a district court "reasonably asked the panel to clarify its decision." The award there was a single figure for "[m]all roof repair" that "left that question open by not specifying what damaged which parts of the mall roof." *Cincinnati Ins. Co. v. Rymer Cos.*, 170 F.4th 1159 (8th Cir. 2026) (slip op. at 2, 6). The same court later explained that "only ambiguous awards require resubmission to the panel." *Jamestown Villas Homeowners Ass'n v. State Farm Fire & Cas. Co.*, No. 25-3154, slip op. at 4 (8th Cir. Sept. 4, 2026). That award needed no clarification, because its amount fit only one defined scope of repair. *Id.* This Award is the opposite: two undefined codes and one figure, which Defendant itself described three different ways. (Compl. ¶¶ 33, 36.)
 
-Courts applying Minnesota law have used the clarification remedy in cases like this one. In *Herll*, a hailstorm damaged the insureds' windows, and the parties disagreed about whether the award covered the front and right windows. The Eighth Circuit held that the award was ambiguous and that the district court "should have returned the matter to the appraisal panel for clarification." *Herll v. Auto-Owners Ins. Co.*, 879 F.3d 293 (8th Cir. 2018) [verify pin]. After another hailstorm, this District held an award ambiguous where the parties disputed which items it covered. The court returned the award to the panel and denied the insurer's motion for summary judgment in its entirety. *Clover Leaf Farm Condo. v. Country Mut. Ins. Co.*, No. 18-cv-2838 (DWF/BRT), Doc. 40 (D. Minn. Mar. 4, 2019) [verify; add WL cite and pin]. And where an award is ambiguous, a court may not ignore the ambiguity and confirm the award anyway; it returns the award to the panel for clarification and further findings. *Fenske v. Integrity Prop. & Cas. Ins. Co.*, No. 22-cv-679 (JRT), Doc. 41 (D. Minn. Jan. 13, 2023) (following *Herll*) [verify; add WL cite and pin]. *Herll* and *Clover Leaf* applied the arbitration-act framework that *Oliver* later held does not govern appraisals. But *Rymer* confirms that the clarification remedy survives *Oliver*.
+Courts applying Minnesota law have used the clarification remedy in cases like this one. In *Herll*, a hailstorm damaged the insureds' windows, and the parties disagreed about whether the award covered the front and right windows. The Eighth Circuit held that the award was ambiguous and that the district court "should have returned the matter to the appraisal panel for clarification." *Herll v. Auto-Owners Ins. Co.*, 879 F.3d 293, 294 (8th Cir. 2018). After another hailstorm, this District held an award ambiguous where the parties disputed which items it covered. The court returned the award to the panel and denied the insurer's motion for summary judgment in its entirety. *Clover Leaf Farm Condo. v. Country Mut. Ins. Co.*, No. 18-cv-2838 (DWF/BRT), Doc. 40 (D. Minn. Mar. 4, 2019). And where an award is ambiguous, a court may not ignore the ambiguity and confirm the award anyway; it returns the award to the panel for clarification and further findings. *Fenske v. Integrity Prop. & Cas. Ins. Co.*, No. 22-cv-679 (JRT/DJF), 2023 WL 186595, at *3 (D. Minn. Jan. 13, 2023) (following *Herll*). *Herll* and *Clover Leaf* applied the arbitration-act framework that *Oliver* later held does not govern appraisals. But *Rymer* confirms that the clarification remedy survives *Oliver*.
 
 These decisions are persuasive rather than binding authority. But Defendant cites nothing to the contrary, and its memorandum does not mention clarification at all.
 
 **Vacatur.** Plaintiffs plead vacatur as the final alternative. (Compl. ¶ 66.) Defendant says the Complaint "fails to set forth any facts which would demonstrate fraud, malfeasance, misfeasance or wrongdoing by the appraisal panel members." (Def. Mem. 13.) That is not so.
 
-Defendant's own memorandum identifies two grounds for setting aside an appraisal award: where "the appraisal panel exceeded the scope of its authority," and where the award results from "fraud, misfeasance, malfeasance or wrongdoing." (Def. Mem. 12 (citing *Second Chance*, 827 N.W.2d 766, and *Mork v. Eureka-Security Fire & Marine Ins. Co.*, 230 Minn. 382, 42 N.W.2d 33 (1950)).) The Complaint pleads facts supporting both, and a third ground that *Mork* also recognizes.
+Defendant's own memorandum identifies two grounds for setting aside an appraisal award: where "the appraisal panel exceeded the scope of its authority," and where the award results from "fraud, misfeasance, malfeasance or wrongdoing." (Def. Mem. 12 (citing *Second Chance*, 827 N.W.2d 766, and *Mork v. Eureka-Security Fire & Marine Ins. Co.*, 230 Minn. 382, 42 N.W.2d 33 (1950)).) The Complaint pleads facts supporting both, and a third ground that Minnesota law also recognizes.
 
 *The Panel exceeded its authority.* As shown in Part V.A.3, the Complaint alleges that the Panel omitted the dining-room window on a prior-payment ground. That ground concerns coverage, not the amount of loss. (Compl. ¶¶ 37, 50, 62.) Taken as true, that allegation states the very ground Defendant's own authority recognizes.
 
@@ -321,7 +321,7 @@ Defendant's own memorandum identifies two grounds for setting aside an appraisal
 
 (Compl. ¶¶ 33–34, 60–62.) These are specific allegations about how the appraisal was conducted, which is what *Mork* addresses.
 
-*No reasonable opportunity to present evidence.* An award may also be set aside if the parties were not given a reasonable opportunity to present evidence to the panel. *Mork*, 42 N.W.2d at 38–39 [verify pin]; *see also Ariel, Inc. v. State Farm Fire & Cas. Co.*, No. 27-CV-22-8407, Order Denying Mot. ¶ 3 (Hennepin Cnty. Dist. Ct. Nov. 5, 2025) (Index #82) (restating the *Mork* grounds). Plaintiffs were asked not to speak with any member of the Panel before, during, or after the inspection, and the Panel produced no report showing what it considered. (Compl. ¶¶ 31, 34, 66.) Taken as true, these allegations describe a process in which Plaintiffs had no meaningful way to put their evidence before the Panel.
+*No reasonable opportunity to present evidence.* In appraisals under insurance policies, "the parties are entitled to be heard and to an opportunity to present evidence." *Dufresne v. Marine Ins. Co.*, 157 Minn. 390, 196 N.W. 560 (1923) (affirming judgment setting aside an appraisal award); *see Schoenich v. Am. Ins. Co.*, 109 Minn. 388, 124 N.W. 5 (1910); *see also Ariel, Inc. v. State Farm Fire & Cas. Co.*, No. 27-CV-22-8407, Order Denying Mot. ¶ 3 (Hennepin Cnty. Dist. Ct. Nov. 5, 2025) (Index #82) (recognizing this ground). Plaintiffs were asked not to speak with any member of the Panel before, during, or after the inspection, and the Panel produced no report showing what it considered. (Compl. ¶¶ 31, 34, 66.) Taken as true, these allegations describe a process in which Plaintiffs had no meaningful way to put their evidence before the Panel.
 
 *The facts about the Panel's conduct are not in Plaintiffs' hands.* *Mork* places on the party challenging an award the burden to establish its ground "by clear allegations and proof." (Def. Mem. 12–13.) The allegations here are clear and specific; proof comes after discovery. The umpire produced no report. When Plaintiffs asked why most of their damaged windows were omitted, Defendant told them to ask their appraiser. And Plaintiffs were told not to communicate with the Panel. (Compl. ¶¶ 31, 34, 39.) The Complaint expressly alleges that discovery may establish further grounds. (Compl. ¶ 66.) Defendant's own conduct confirms that the facts lie elsewhere: it is now subpoenaing the files of both appraisers and the umpire. (Lu Decl. Ex. 1.)
 
@@ -358,8 +358,8 @@ If the Court is inclined to stay anything, Plaintiffs ask that the stay be limit
 
 Defendant's summary-judgment argument rests on two propositions. A defendant is entitled to judgment "when the record reflects the complete lack of proof on an essential element of the plaintiff's claim." And "[w]hen a motion for summary judgment is made and supported, the adverse party must present facts showing that there is a genuine issue for trial." (Def. Mem. 7 (citing *Lubbers v. Anderson*, 539 N.W.2d 398, 401 (Minn. 1995), and Minn. R. Civ. P. 56.05).) Neither applies here, because Defendant's motion is not "made and supported," for five reasons.
 
-1. **The standard assumes discovery is complete.** Summary judgment should be avoided where further inquiry into the facts would assist in applying the law. *See Donnay v. Boulware*, 275 Minn. 37, 144 N.W.2d 711, 716 (1966) [verify cite and pin]. Discovery here does not close until March 15, 2027. No deposition has been taken, and expert disclosures are not yet due. (Sched. Order ¶ 3.)
-2. **Defendant identifies no element and cites no record.** A motion for summary judgment must identify each claim or defense, or part of one, on which judgment is sought. Minn. R. Civ. P. 56.01 [verify]. As shown in Part IV.B, the movant bears the initial burden. Defendant does neither. Its memorandum also omits the statement of issues and the list of record documents that Minn. Gen. R. Prac. 115.03(d) requires.
+1. **The standard assumes discovery is complete.** Summary judgment should be avoided where further inquiry into the facts would assist in applying the law. *See Donnay v. Boulware*, 275 Minn. 37, 45, 144 N.W.2d 711, 716 (1966). Discovery here does not close until March 15, 2027. No deposition has been taken, and expert disclosures are not yet due. (Sched. Order ¶ 3.)
+2. **Defendant identifies no element and cites no record.** A motion for summary judgment must identify each claim or defense, or part of one, on which judgment is sought. Minn. R. Civ. P. 56.01. As shown in Part IV.B, the movant bears the initial burden. Defendant does neither. Its memorandum also omits the statement of issues and the list of record documents that Minn. Gen. R. Prac. 115.03(d) requires.
 3. **Defendant's own exhibits contain proof on each element of Count I.** The record Defendant filed shows:
    - the insurance contract (Def. Ex. A);
    - hail as the cause of loss (Def. Ex. F; Answer ¶ 32);
@@ -368,24 +368,24 @@ Defendant's summary-judgment argument rests on two propositions. A defendant is 
    - claimed damages above the deductible (Compl. ¶¶ 30, 52).
 
    That record does not reflect "the complete lack of proof."
-4. **Preclusion is Defendant's defense, and Defendant bears the burden of proving it.** *Lubbers* concerns the elements of a plaintiff's claim. Whether the Award decided the windows and items it does not mention is a matter of Defendant's defense. A party relying on a defense must prove it. Once the insured makes a prima facie showing of coverage, "the burden of proof then shifts to the insurer to prove facts establishing avoidance of liability under the insurance policy as an affirmative defense." *Boedigheimer v. Taylor*, 287 Minn. 323, 329, 178 N.W.2d 610, 614 (1970); *see also SCSC Corp. v. Allied Mut. Ins. Co.*, 536 N.W.2d 305, 313 (Minn. 1995) [verify pins]. Defendant offered no evidence of what the Panel evaluated: no declaration from any Panel member, and not the Panel's files, which Defendant is still subpoenaing.
-5. **Where an element turns on facts held by the Panel or by Defendant, a continuance is warranted.** That includes the grounds for vacatur. Trial courts should grant continuances liberally, particularly when the party opposing summary judgment has had insufficient time to complete discovery. *Rice v. Perl*, 320 N.W.2d 407, 412 (Minn. 1982). There is a presumption in favor of granting a continuance to allow sufficient time for discovery. *Cargill Inc. v. Jorgenson Farms*, 719 N.W.2d 226, 231 (Minn. App. 2006) [verify both pins].<sup>1</sup>
+4. **Preclusion is Defendant's defense, and Defendant bears the burden of proving it.** *Lubbers* concerns the elements of a plaintiff's claim. Whether the Award decided the windows and items it does not mention is a matter of Defendant's defense. A party relying on a defense must prove it. Once the insured makes a prima facie showing of coverage, "the burden of proof then shifts to the insurer to prove facts establishing avoidance of liability under the insurance policy as an affirmative defense." *Boedigheimer v. Taylor*, 178 N.W.2d 610, 614 (Minn. 1970); *see also SCSC Corp. v. Allied Mut. Ins. Co.*, 536 N.W.2d 305, 313 (Minn. 1995) (insurer bears the burden of proving an exclusion), *overruled on other grounds by Bahr v. Boise Cascade Corp.*, 766 N.W.2d 910 (Minn. 2009). Defendant offered no evidence of what the Panel evaluated: no declaration from any Panel member, and not the Panel's files, which Defendant is still subpoenaing.
+5. **Where an element turns on facts held by the Panel or by Defendant, a continuance is warranted.** That includes the grounds for vacatur. Trial courts should grant continuances liberally, particularly when the party opposing summary judgment has had insufficient time to complete discovery. *Rice v. Perl*, 320 N.W.2d 407, 412 (Minn. 1982). There is a presumption in favor of granting a continuance to allow sufficient time for discovery. *Cargill Inc. v. Jorgenson Farms*, 719 N.W.2d 226, 231 (Minn. App. 2006).<sup>1</sup>
 
-<sup>1</sup> These decisions apply the continuance provision formerly numbered Rule 56.06, now Rule 56.04. [Verify the current numbering and text.]
+<sup>1</sup> These decisions apply the continuance provision formerly numbered Rule 56.06, now Rule 56.04 (amended effective July 1, 2018).
 
 #### 2. Rule 56.04
 
-Plaintiffs cannot yet present by affidavit or declaration all facts essential to their opposition, for the reasons stated in the Rule 56.04 Declaration of Yibiao Lu. The discovery still needed includes:
+Plaintiffs cannot yet present by affidavit all facts essential to their opposition, for the reasons stated in the Rule 56.04 Declaration of Yibiao Lu. The discovery still needed includes:
 
 - the appraisers' and umpire's files, which Defendant itself is subpoenaing;
 - the depositions of the umpire, both appraisers, and Defendant's adjuster; and
 - Plaintiffs' expert disclosures, due March 15, 2027.
 
-The Court should deny the alternative motion, or continue it until that discovery is complete. Minn. R. Civ. P. 56.04 [verify text].
+The Court should deny the alternative motion, or continue it until that discovery is complete. Minn. R. Civ. P. 56.04.
 
 Any material from the Panel's files that Defendant first offers in reply would be improper, because a reply is limited to "new legal or factual matters raised by an opposing party's response." Minn. Gen. R. Prac. 115.03(c). If the Court were to consider such material, Plaintiffs would be entitled to a reasonable opportunity to respond.
 
-Nor could a later statement from a single Panel member establish what the Award decided. The Award speaks for itself, and an arbitrator's testimony may not be used to impeach or add to an award. *Grudem Bros. Co. v. Great W. Piping Corp.*, 297 Minn. 313, 213 N.W.2d 920 (1973) [verify pin; confirm it still applies to appraisal awards after *Oliver*]. If the Award's scope is unclear, the remedy is clarification by the Panel (Part V.B.3), not one member's after-the-fact account.
+Nor could a later statement from a single Panel member establish what the Award decided. "Under Minnesota law, appraiser testimony plays a role in discovering wrongdoing, but not in 'explaining or altering the award.'" *Rymer*, 170 F.4th at 1164 (quoting *Levine v. Lancashire Ins. Co.*, 66 Minn. 138, 68 N.W. 855, 858 (1896)). If the Award's scope is unclear, the remedy is clarification by the Panel (Part V.B.3), not one member's after-the-fact account.
 
 ## VI. CONCLUSION
 
@@ -398,7 +398,7 @@ The Award did not decide the unsubmitted components, the other dented windows, o
 
 [Count IV disposition to be added.]
 
-Plaintiffs acknowledge that sanctions may be imposed under Minn. Stat. § 549.211. [Verify whether the statute requires this acknowledgment on a memorandum or whether it is customary only.]
+Plaintiffs acknowledge that sanctions may be imposed under Minn. Stat. § 549.211.
 
 | | |
 |---|---|
@@ -424,12 +424,11 @@ Plaintiffs acknowledge that sanctions may be imposed under Minn. Stat. § 549.21
 **Before filing, check:**
 - Prieve photograph numbers against FIE 0194–0303. Describe them as "dents, marks, and indentations," never as "25 windows with dents."
 - The Answer's index number and the motion's index number.
-- The FIE 0030–0031 page reference for the appraisal clause.
 - Fill in the page numbers in the Table of Contents.
-- Verify every authority marked [verify] (19 in this draft). Priorities: the *Boedigheimer* quotation (taken from the *Hardy* order, not the opinion), the *PSS* paraphrase, *Clover Leaf*, the Rule 56.04 text, and § 549.211.
+- Citations verified 12/13/2026 (see `Citation_Verification_2026-12-13.md`). Still open: *Thiele* pin (from FIE's counsel's own *Hardy* brief), *PSS* has no pin, *Rymer* quotes cite slip-opinion pages.
 - Mask restricted identifiers in every exhibit, including the November 30 email (Gen. R. Prac. 11); say "Defendant," not "FIE," in the text (Bates numbers such as "FIE 1818" are fine).
 - Convert to `.docx` per `Filings/Document_Formatting_Standard.md`; confirm the page count (35-page limit, Gen. R. Prac. 115.05).
-- Add a Table of Authorities [verify whether Gen. R. Prac. 115.03(d) requires one].
+- Optional: add a Table of Authorities (Gen. R. Prac. 115.03(d) does not require one).
 - Delete the drafter's notes, all LAWYER tags, and every bracketed note.
 - Decide Count IV and fill its placeholders (Introduction, Issues, § V.B.4, Conclusion, proposed order).
 - Pay the response fee (budget $100).
