@@ -242,12 +242,23 @@ In Plaintiffs' own text in every document filed, served, or produced, call the o
 - **Internal notes** (drafter's notes, SJ notes, analyses) may keep using "FIE."
 
 
+## 11. Paper-filed memoranda and motions: line spacing
+
+Adopted 12/14/2026 (Bill's instruction), first applied to the opposition to Defendant's Rule 12.03 motion.
+
+Plaintiffs are excluded from eFS (Scheduling Order ¶ 12(a)(i)) and **file in person** at Civil Filing, Room C-332. Papers not filed electronically "shall be double spaced" (Minn. Gen. R. Prac. 6.01), printed on one side, with no cover and a single staple in the upper left (Rules 6.01–6.03). §1's "single" spacing covers served discovery papers, not memoranda filed with the Court.
+
+- **Body text:** double-spaced, 0 pt after, 0.5" first-line indent.
+- **Section and subsection titles:** **single-spaced**, 12 pt before and after. Defendant's 12/9/2026 memorandum formats its titles the same way.
+- **Single-spaced:** the caption, tables, signature blocks, and footnotes.
+
 ---
 
 ## Change log
 
 | Date | Change |
 |---|---|
+| 2026-12-14 | **New §11:** paper-filed memoranda are double-spaced (Gen. R. Prac. 6.01) with single-spaced section titles, as in Defendant's memorandum. |
 | 2026-11-24 | **§9 productions revised:** black boxes that cover only the hidden part of a number, no inserted text or page labels; premium amounts redacted; Bates stamp moved where it would overlap text. |
 | 2026-11-24 | **§9 extended:** bank account numbers, the 2014 claim number, complaint IDs (beyond the rule), and SSN/EIN/TIN; redaction labels and disclosure for productions. |
 | 2026-11-22 | **New §10: "Defendant," not "FIE,"** in Plaintiffs' own text; requests restated verbatim, Bates numbers, and quotations unchanged. Applied to the RFA responses, interrogatory answers, and RFP responses. |

@@ -96,21 +96,27 @@ After a discovery conference on November 19, 2026, the Court ordered Defendant t
 
 No depositions have been taken. Discovery closes, and expert disclosures are due, on March 15, 2027. (Sched. Order ¶ 3.)
 
+## RECORD BEFORE THE COURT
+
+Plaintiffs rely only on the Complaint, Defendant's Answer, and Defendant's Exhibits A, C, D, and F, and address Exhibit E only because Defendant relies on it. Exhibit 1 to the Lu Declaration is offered only on the motion to stay. Defendant's Exhibits G through L, and paragraphs 8 through 10 of counsel's affidavit, concern only the motion to stay; Plaintiffs ask the Court to exclude them when it decides the motion for judgment on the pleadings.
+
 ## LEGAL STANDARD
 
-### A. Judgment on the pleadings
+### A. Judgment on the pleadings (Rule 12.03)
 
 On a motion for judgment on the pleadings, the Court takes the complaint's factual allegations as true and draws all inferences in the non-moving party's favor. *Burt v. Rackner, Inc.*, 902 N.W.2d 448, 451 (Minn. 2017) (cited at Def. Mem. 2 n.1, 6). A claim is sufficient "if it is possible on any evidence which might be produced, consistent with the pleader's theory, to grant the relief demanded." *Walsh v. U.S. Bank, N.A.*, 851 N.W.2d 598 (Minn. 2014). Minnesota does not apply the federal plausibility standard. *Id.*
 
 The Court may consider documents the Complaint references, *N. States Power Co. v. Minn. Metro. Council*, 684 N.W.2d 485, 490–91 (Minn. 2004); *In re Hennepin Cnty. 1986 Recycling Bond Litig.*, 540 N.W.2d 494, 497 (Minn. 1995), but considering what a document says is not accepting its assertions as true. Where a referenced document, such as Defendant's denial letter and its engineer's conclusions (Def. Ex. C), conflicts with the Complaint, the Complaint controls. *Burt*, 902 N.W.2d at 451.
 
-Plaintiffs rely only on the Complaint, Defendant's Answer, and Defendant's Exhibits A, C, D, and F, and address Exhibit E only because Defendant relies on it. Exhibit 1 to the Lu Declaration is offered only on the motion to stay. Plaintiffs ask the Court to decide the motion on the pleadings.
+If the Court considers any matter outside the pleadings, the motion must be treated as one for summary judgment, and Plaintiffs are entitled to a reasonable opportunity to present material under Rule 56. Minn. R. Civ. P. 12.03.
 
-Defendant's Exhibits G through L, and paragraphs 8 through 10 of counsel's affidavit, concern only the motion to stay. Plaintiffs ask the Court to exclude them when it considers the motion for judgment on the pleadings. If the Court considers any matter outside the pleadings, the motion must be treated as one for summary judgment, and Plaintiffs are entitled to a reasonable opportunity to present material under Rule 56. Minn. R. Civ. P. 12.03.
-
-### B. Summary judgment, if the motion is converted
+### B. Summary judgment, if the motion is converted (Rule 56)
 
 The movant bears the initial burden of making a prima facie showing that there is no genuine issue of material fact and that it is entitled to judgment as a matter of law. Minn. R. Civ. P. 56.01, 56.03(a); *Thiele v. Stich*, 425 N.W.2d 580, 583 (Minn. 1988). The Court views the evidence in the light most favorable to the non-moving party. *Fabio v. Bellomo*, 504 N.W.2d 758, 761 (Minn. 1993). Only if the movant makes that showing must the non-moving party present evidence sufficient to permit reasonable persons to draw different conclusions. *DLH, Inc. v. Russ*, 566 N.W.2d 60, 69–71 (Minn. 1997). If the non-moving party shows by affidavit that it cannot yet present facts essential to its opposition, the Court may defer or deny the motion, or allow time for discovery. Minn. R. Civ. P. 56.04. A declaration under Minn. Stat. § 358.116 serves as an affidavit. Minn. Gen. R. Prac. 15.
+
+### C. Stay of discovery (Rule 26.03)
+
+A stay of discovery is a protective order. The party seeking it must show good cause. Minn. R. Civ. P. 26.03. Filing a Rule 12 motion does not stay discovery automatically.
 
 ## ARGUMENT
 
@@ -265,7 +271,7 @@ Nor could a later statement from a single Panel member establish what the Award 
 
 ### VI. Discovery should not be stayed because Defendant has shown no good cause under Rule 26.03.
 
-There is no automatic stay of discovery when a Rule 12 motion is filed. A stay is a protective order, which requires a showing of good cause. Minn. R. Civ. P. 26.03. Defendant does not cite Rule 26.03 or attempt that showing; it relies only on the general proportionality language of Rules 1 and 26.02(b). (Def. Mem. 14.)
+Defendant does not cite Rule 26.03 or attempt the good-cause showing it requires; it relies only on the general proportionality language of Rules 1 and 26.02(b). (Def. Mem. 14.)
 
 Defendant calls Plaintiffs' discovery "oppressive and abusive." (Def. Mem. 13.) The record shows otherwise.
 
