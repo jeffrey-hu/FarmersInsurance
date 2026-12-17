@@ -1,14 +1,14 @@
 > **DRAFTER'S NOTES — DELETE BEFORE FILING**
-> - **Version A: assumes a limited-scope lawyer reviews it by about 12/18.** It was reorganized by count on 12/14/2026: § I answers for Counts I–II (coverage, itemization and the post-2020 windows, good faith, the deductible), § II for Count III (non-preclusion, clarification, modification, vacatur), and § III is reserved for Count IV. Compared with Version B it adds: the specific amendments; the conferral point; and a full **conditional** summary-judgment showing (§ V.B), with a Rule 115.03(d) recital of disputed facts and a conditional fact declaration.
+> - **Version A: assumes a limited-scope lawyer reviews it by about 12/18.** It was reorganized by count on 12/14/2026: § I answers for Counts I–II (coverage, itemization, the post-2020 windows, the deductible), § II for Count III (non-preclusion, clarification, modification, vacatur), and § III is reserved for Count IV. Compared with Version B it adds: the specific amendments; the conferral point; and a full **conditional** summary-judgment showing (§ V.B), with a Rule 115.03(d) recital of disputed facts and a conditional fact declaration.
 > - Questions for the reviewing lawyer are tagged **[LAWYER Q1]–[LAWYER Q7]**.
 > - **Order of points** (Bill, 12/11):
 >   - first, ¶ 49(b) (unsubmitted items) and ¶ 61 (siding);
 >   - then ¶ 38, ¶ 49(a), and ¶ 62 (the windows);
 >   - ¶ 50 and ¶ 65(d)(iv) for clarification;
 >   - ¶ 52 for the deductible;
->   - ¶ 53 for the good-faith theory (§ I.C).
+>   - ¶ 53 (good faith): not argued; preserved by footnote 1 in § I (changed 12/17/2026: Minnesota treats it as a contract theory with contract damages only, and *Selective Ins. Co. v. Sela* (D. Minn. 2019) rejects it for denial-of-benefits claims; save the claim-handling story for the § 604.18 motion).
 >
->   **Left out on purpose:** matching (¶ 51), the ¶ 65(d)(v) methodology request, and interior water and mold damage (the leaks themselves are in § V.B, item 6). Matching and incidental costs are preserved by one sentence in § I.D.
+>   **Left out on purpose:** matching (¶ 51), the ¶ 65(d)(v) methodology request, and interior water and mold damage (the leaks themselves are in § V.B, item 3). Matching, incidental costs, and good faith are preserved by footnote 1 in § I.
 > - **Count IV is reserved** (§ III). If Plaintiffs concede it, move the concession to the start of the Argument.
 > - **Citations verified 12/13/2026** against the opinions, statutes, and rules; see `Citation_Verification_2026-12-13.md` in this folder.
 > - **Added 12/12** from the MCRO and case research (`LegalReferences/MCRO_FIE_Cases/Analysis_2026-12-12.md`; `OffenseStrategies/Jan6Hearing/Similar_MN_Cases_and_Briefs_2026-12-12.md`). All of these authorities have since been checked; see the citation-verification bullet above.
@@ -33,11 +33,11 @@ This case is about hail damage from the July 13, 2024 storm. Defendant's own eng
 
 *First, the coverage disputes are for the Court to decide, not the appraisal panel.* An appraisal panel decides only the amount of loss, including its cause. The appraisal panel (the "Panel") was never asked to decide the downspouts, flashing, or door screen. And the only reason given for leaving out the dining-room window, a 2020 payment for one of its three sashes, is a coverage question the Panel could not decide. (Compl. ¶¶ 37, 49–50.)
 
-*Second, the Award is not itemized as the law requires, and it does not address the windows dented after 2020.* The appraisal statute and the Policy require a separate statement for each item. The Award instead names two windows by undefined codes, gives one combined figure, merges the two siding items into one $0 line, and describes no damage. It says nothing about the other dented windows, which Defendant attributes to its 2020 claim even though its own 2020 inspection found dents on only two window units. If the Panel treated those dents as pre-existing, that was a finding on cause. If it excluded them as wear and tear or as already paid, that was a coverage ruling for the Court. The Award does not say which. (Compl. ¶¶ 23, 33, 50, 60–61.)
+*Second, the Award is not itemized as the law requires.* The appraisal statute and the Policy require a separate statement for each item. The Award instead names two window designations by undefined codes, gives one combined figure, merges the two siding items into one $0 line, and describes no damage. (Compl. ¶¶ 33, 60–61.)
 
-*Third, Defendant did not handle the claim fairly, and the Award cannot answer that.* Defendant denied the claim three days before its own adjuster saw dents on multiple windows. It limited its engineer to "windows only," then used his report to deny the entire claim. And it refused to consider any evidence from Plaintiffs that did not come from an engineer. (Compl. ¶¶ 15–16, 18, 22(a), 24, 53.) Those allegations concern Defendant's conduct, not the amount of loss, and state a breach of the implied covenant of good faith. Defendant's motion does not address them.
+*Third, the Award does not address the windows dented after 2020.* It says nothing about the other dented windows, which Defendant attributes to its 2020 claim even though its own 2020 inspection found dents on only two window units. If the Panel treated those dents as pre-existing, that was a finding on cause. If it excluded them as wear and tear or as already paid, that was a coverage ruling for the Court. The Award does not say which. (Compl. ¶¶ 23, 33, 50.)
 
-Defendant's only challenge to the Complaint goes to vacatur, the last of Plaintiffs' alternative requests, and the grounds for vacatur are pleaded in any event. Defendant offers no evidence from anyone with personal knowledge, and discovery remains open until March 15, 2027.
+Defendant asserts that the Award resolved the claim but never says what the Award actually decided. Its legal arguments go only to modification and vacatur, and it never mentions clarification. The grounds for vacatur are pleaded in any event. Defendant offers no evidence from anyone with personal knowledge, and discovery remains open until March 15, 2027.
 
 [Count IV: reserved.]
 
@@ -45,9 +45,9 @@ Plaintiffs therefore ask the Court to deny the motion in its entirety, including
 
 ## STATEMENT OF THE ISSUES
 
-1. Did the September 12, 2025 Award resolve Plaintiffs' claim "in its entirety," when (a) the downspouts, flashing, and door screen were never submitted to the Panel; (b) the Award identifies two windows only by undefined codes and does not say why the Panel awarded nothing for the other dented windows; and (c) the only stated ground for omitting the dining-room window, a prior payment, is a coverage question for the Court?
+1. Did the September 12, 2025 Award resolve Plaintiffs' claim "in its entirety," when (a) the downspouts, flashing, and door screen were never submitted to the Panel; (b) the Award identifies two window designations only by undefined codes, with one combined figure and no separate statement for each item; (c) the Award does not say why the Panel awarded nothing for the other dented windows; and (d) the only stated ground for omitting the dining-room window, a prior payment, is a coverage question for the Court?
 
-2. Does the Complaint state claims for breach of contract, including breach of the implied covenant of good faith in handling the claim, declaratory relief, and relief concerning the Award, namely non-preclusion, clarification, and, as a final alternative, vacatur, when Defendant challenges only the vacatur allegations?
+2. Does the Complaint state claims for breach of contract, declaratory relief, and relief concerning the Award, namely non-preclusion, modification, clarification, and, as a final alternative, vacatur, when Defendant does not address what the Award decided or the request for clarification?
 
 3. Has Defendant shown good cause under Minn. R. Civ. P. 26.03 to stay "further discovery"?
 
@@ -65,7 +65,7 @@ Defendant insures Plaintiffs' Eden Prairie home under Policy XXXXX-49-65, which 
 
 Defendant's own records also show the windows' condition before the storm. After a 2020 hail claim, Defendant inspected the home on October 13, 2020. It found hail dents on two window units and identified no other dented sash or window anywhere on the home. (Compl. ¶ 23(a)–(b).) The gutters and downspouts were replaced after September 13, 2021, and they too are now dented. (Compl. ¶¶ 22(c), 49(b).)
 
-### B. The Panel was asked to decide only three items.
+### B. The Panel was asked to decide only three items, as Defendant agrees.
 
 On August 3, 2025, Plaintiffs' contractor, Pure Construction, filed a demand for appraisal on their behalf (the "Demand"), with Plaintiffs' sworn proof of loss claiming $310,000. (Compl. ¶ 30.) The Demand listed three "items to be considered by the appraisal panel": "Windows," "Siding (repaint)," and "Siding (R&R)." (Def. Ex. D; Compl. ¶ 30.) Defendant admits this. (Answer ¶ 30.) The Demand did not list downspouts, flashing, or doors. (Compl. ¶ 49(b).)
 
@@ -73,21 +73,19 @@ On August 3, 2025, Plaintiffs' contractor, Pure Construction, filed a demand for
 
 Plaintiffs' appraiser, John Foster, was selected and retained through Pure Construction. Plaintiffs did not select, interview, or vet him. (Compl. ¶ 31.) Plaintiffs asked to communicate with the Panel before the appraisal but were never given the opportunity. (Compl. ¶ 66.)
 
-### D. The Award is not itemized and is silent on most of the windows.
+### D. The Award is not itemized.
 
-The Award has three lines, each marked "Hail" in a "Causation" column: "Siding & Paint," $0; "Windows F1.7 B1.2," $12,800 replacement cost and $6,400 actual cash value; and "Debris," $0. (Def. Ex. F.) It does not define "F1.7" or "B1.2," describes no damage, gives one figure for both windows, and combines the two submitted siding items into one line. (Compl. ¶¶ 33, 61.) The umpire produced no report or estimate. (Compl. ¶ 34.) Defendant itself has placed the rear awarded window first in the dining room, then in the family room, then in the dining room again. (Compl. ¶ 36; Answer ¶ 36.)
+The Award has three lines, each marked "Hail" in a "Causation" column: "Siding & Paint," $0; "Windows F1.7 B1.2," $12,800 replacement cost and $6,400 actual cash value; and "Debris," $0. (Def. Ex. F.) It does not define "F1.7" or "B1.2," describes no damage, gives one figure for both window designations, and combines the two submitted siding items into one line. (Compl. ¶¶ 33, 61.) The umpire produced no report or estimate. (Compl. ¶ 34.) Defendant itself has placed the rear awarded window first in the dining room, then in the family room, then in the dining room again. (Compl. ¶ 36; Answer ¶ 36.)
+
+### E. The Award is silent on most of the windows.
 
 The Award says nothing about the other dented windows, including a two-sash garage window that appears in no inspection or appraisal record. (Compl. ¶¶ 33, 38, 49(a).) It also omits the front dining-room window, which Defendant's appraiser documented as damaged but excluded as damage "from the prior claim," although only one of its three sashes was within Defendant's 2020 payment. (Compl. ¶ 37.)
 
-### E. The Panel's hail finding refutes the conclusions of Defendant's engineer.
+The Panel's finding that hail caused the damage to the awarded windows, including B1.2 in the rear family room, where Defendant's engineer had recorded dents, is contrary to his conclusion that "no recent hail damage has occurred to windows" at the home. (Answer ¶¶ 32, 36; Compl. ¶¶ 22(g), 42; Def. Ex. C at FIE 0684, 0686.)
 
-The Panel's finding that hail caused the damage to the awarded windows, including B1.2 in the rear family room, where Defendant's engineer had recorded dents, refutes his conclusion that "no recent hail damage has occurred to windows" at the home. (Answer ¶¶ 32, 36; Compl. ¶¶ 22(g), 42; Def. Ex. C at FIE 0684, 0686.)
+### F. Defendant's denials and its response to the Award.
 
-### F. Defendant's handling of the claim.
-
-On August 29, 2024, Defendant's inspection vendor photographed every window wrap and tagged each one "Damaged – No." (Compl. ¶ 15.) On September 3, Defendant denied the claim, stating that "interior water damage around your windows was observed. There were no other damages observed." (Compl. ¶ 18.) Three days later, Defendant's own senior claim adjuster inspected the home and saw dents on multiple windows. (Compl. ¶ 16.) Defendant then limited its engineer's assignment to "windows only." (Compl. ¶ 22(a).) On November 4, it denied the claim again, citing six exclusions, including wear and tear and marring. (Compl. ¶ 19; Def. Ex. C.) On February 3, 2025, Defendant's field claim supervisor told Plaintiffs that Defendant would not review any evidence or documents from them unless they came from an engineer. (Compl. ¶ 24.)
-
-After the Award, Defendant applied the $17,720 deductible, paid nothing, and, when Plaintiffs asked why most of their damaged windows were left out, told them to ask their appraiser. (Compl. ¶¶ 35, 39.)
+Defendant denied the claim on September 3, 2024, stating that "[t]here were no other damages observed," and again on November 4, 2024, citing six exclusions, including wear and tear and marring, based on its engineer's report. (Compl. ¶¶ 18–19; Def. Ex. C.) After the Award, Defendant applied the $17,720 deductible, paid nothing, and, when Plaintiffs asked why most of their damaged windows were left out, told them to ask their appraiser. (Compl. ¶¶ 35, 39.)
 
 ### G. Procedural posture
 
@@ -121,9 +119,11 @@ A stay of discovery is a protective order. The party seeking it must show good c
 
 ## ARGUMENT
 
-### I. The Complaint states claims for breach of contract and declaratory judgment (Counts I and II) because the Award did not decide coverage, the unsubmitted items, the unaddressed windows, or Defendant's handling of the claim.
+### I. The Complaint states claims for breach of contract and declaratory judgment (Counts I and II) because the Award did not decide coverage, the unsubmitted items, or the unaddressed windows.
 
-Defendant's sole argument against Counts I and II is that the Award "resolved" Plaintiffs' claim "in its entirety." (Def. Mem. 1, 5, 13.) It did not. The Award fixed one figure for two windows. It did not decide coverage, which belongs to the Court (Part I.A); it did not itemize the loss or address the other dented windows (Part I.B); and it could not decide whether Defendant handled the claim in good faith (Part I.C). Plaintiffs need not set the Award aside: their contract claims proceed on what it left undecided. (Compl. ¶¶ 49, 53, 63.) Taking those allegations as true, as the Court must, *Burt*, 902 N.W.2d at 451, Counts I and II state claims.
+Defendant's sole argument against Counts I and II is that the Award "resolved" Plaintiffs' claim "in its entirety." (Def. Mem. 1, 5, 13.) It did not. The Award fixed one figure for two windows. It did not decide coverage, which belongs to the Court (Part I.A); it did not itemize the loss (Part I.B); and it did not address the other dented windows (Part I.C). Plaintiffs need not set the Award aside: their contract claims proceed on what it left undecided. (Compl. ¶¶ 49, 63.) Taking those allegations as true, as the Court must, *Burt*, 902 N.W.2d at 451, Counts I and II state claims.<sup>1</sup>
+
+<sup>1</sup> Defendant's motion does not address Count I's matching, incidental-cost, or good-faith theories (Compl. ¶¶ 51–53), and Plaintiffs do not waive them. *See Columbia Cas. Co. v. 3M Co.*, 814 N.W.2d 33 (Minn. App. 2012) (implied-covenant claim may be pleaded alongside breach of contract).
 
 #### A. Coverage is for the Court; the Panel decided only the amount of loss for the items submitted to it.
 
@@ -135,11 +135,15 @@ An appraisal panel decides the amount of loss, including its cause, for what the
 
 **Plaintiffs' appraiser's signature.** Defendant repeatedly stresses that "Plaintiffs' own appraiser" signed the Award. (Def. Mem. 4, 5, 13.) But each appraiser must be "competent and disinterested, independent" (Def. Ex. A at FIE 0031), and a signature by two Panel members fixes the amount of loss only for what was submitted. It is not a concession by Plaintiffs that the Award decided anything more. Taken as true, Plaintiffs did not even select him; he was selected and retained through their contractor. (Compl. ¶ 31.) Even if considered, the retainer form's statement that "a representative (not the appraiser) will present the claim" (Def. Ex. E) could not relieve the Panel of its duty to state value and loss for each item.
 
-#### B. The Award is not itemized as the law requires and does not address the windows dented after 2020.
+#### B. The Award is not itemized as the law requires.
 
 Minnesota's standard fire policy statute requires the appraisers to "appraise the loss, stating separately actual value and loss to each item," and gives determinative effect only to "an award in writing, *so itemized*." Minn. Stat. § 65A.01, subd. 3 (emphasis added). The Policy clause Defendant quotes requires the same: a statement of value, cost, and "a description of the damage and extent of damage for each item of property." (Def. Mem. 3; Def. Ex. A at FIE 0031.)
 
-The Award does neither. Plaintiffs submitted two siding items; the Award combines them into a single $0 "Siding & Paint" line. (Def. Exs. D, F; Compl. ¶ 61.) It gives one combined figure for two windows, identifies them only by codes it does not define, and describes no damage. (Def. Ex. F; Compl. ¶¶ 33, 60.) Even Defendant could not consistently say which two windows the codes mean. (Compl. ¶ 36.) The question is not whether two windows is too few, but which windows the Panel evaluated. The Award does not say. Defendant's engineer documented dents, marks, and indentations at more than twenty windows the Award does not mention, and one garage window appears in no inspection record at all. (Compl. ¶¶ 17, 38, 49(a).)
+The Award does neither. Plaintiffs submitted two siding items; the Award combines them into a single $0 "Siding & Paint" line. (Def. Exs. D, F; Compl. ¶ 61.) It gives one combined figure for two windows, identifies them only by codes it does not define, and describes no damage. (Def. Ex. F; Compl. ¶¶ 33, 60.) Even Defendant could not consistently say which two windows the codes mean. (Compl. ¶ 36.) Under the statute, only an award "so itemized" determines the loss; this Award cannot determine it for anything it fails to identify. Minn. Stat. § 65A.01, subd. 3.
+
+#### C. The Award does not address the windows dented after 2020.
+
+The question is not whether two windows is too few, but which windows the Panel evaluated. The Award does not say. Defendant's engineer documented dents, marks, and indentations at more than twenty windows the Award does not mention, and one garage window appears in no inspection record at all. (Compl. ¶¶ 17, 38, 49(a).)
 
 Nor can the omitted windows be dismissed as old damage. Defendant's engineer attributed their dents to "a prior hail claim," to blunt objects, or to installation. (Def. Ex. C; Compl. ¶ 22(i).) The Complaint alleges facts that, taken as true, contradict him:
 - Defendant's own 2020 inspection found dents on only two window units. (Compl. ¶ 23.)
@@ -150,28 +154,17 @@ What caused the dents on the windows the Award does not address is a question of
 
 The Award therefore "remains binding on Defendant as far as it went, including the panel's hail-causation finding for the awarded windows," but "does not preclude Plaintiffs' breach-of-contract claim (Count I) as to any window, sash, or item the award did not separately itemize." (Compl. ¶ 63.) Defendant says Plaintiffs contend the Award binds "only" Defendant. (Def. Mem. 5.) The question is not whom the Award binds, but what it decided. An award cannot bind anyone on items it never decided.
 
-#### C. Defendant's unfair handling of the claim states a claim the Award could not decide.
+#### D. The Complaint alleges covered loss above the deductible, and Count II stands with Count I.
 
-Count I also alleges that Defendant breached the implied covenant of good faith and fair dealing in handling the claim. (Compl. ¶ 53.) Every contract includes that covenant. *In re Hennepin Cnty. 1986 Recycling Bond Litig.*, 540 N.W.2d 494, 502 (Minn. 1995). Plaintiffs plead it as a contract theory, not as an independent tort. An insured may plead breach of the implied covenant against its insurer alongside breach of contract, even when both rest on the same conduct, so long as it seeks contract rather than tort remedies. *Columbia Cas. Co. v. 3M Co.*, 814 N.W.2d 33 (Minn. App. 2012). The allegations concern Defendant's conduct, not the amount of loss. Defendant:
-- denied the claim on September 3, 2024 on a vendor report that marked every component "Damaged – No," three days before its own adjuster saw dents on multiple windows;
-- limited its engineer to "windows only," then used his report to deny the entire claim; and
-- refused to review any evidence from Plaintiffs that did not come from an engineer.
-
-(Compl. ¶¶ 15–16, 18, 22(a), 24, 53.) An appraisal panel decides the amount of loss. *Quade*, 814 N.W.2d at 706–07. It does not decide whether the insurer handled the claim in good faith. So even if the Award had decided every window, this theory would remain. Defendant does not address it.
-
-#### D. The Complaint alleges a covered loss exceeding the deductible, and the declarations Plaintiffs seek follow from Parts I.A–C.
-
-Defendant's "no payment" position rests on the Award's figure falling below the $17,720 deductible. (Def. Mem. 1; Compl. ¶ 35.) That matters only if the Award decided the whole loss. The Complaint alleges that the covered loss, including the unsubmitted components, the windows the Award did not address, and the necessary costs of replacement, exceeds the deductible; Plaintiffs' sworn proof of loss claimed $310,000. (Compl. ¶¶ 30, 52.) That is a question of fact. Count I also pleads matching and incidental-cost theories (Compl. ¶¶ 51–52), which the Court need not reach.
-
-Count II seeks declarations that track Parts I.A through I.C, including that the Award did not resolve coverage for windows the Panel did not evaluate, that a prior payment for one sash does not bar recovery for the others, and that the Policy's marring exclusion, which restores coverage for marring caused by hail and defines marring to include denting, does not defeat coverage for hail dents. (Compl. ¶ 57(c), (d), (h)–(j).) Defendant has denied coverage twice, applied the Award to pay nothing, and maintains that the claim is "settled per the binding appraisal award received." (Compl. ¶ 56.) That is a justiciable controversy under Minn. Stat. ch. 555. Defendant offers no separate argument against Count II.
+Defendant's "no payment" position depends on the Award having decided the whole loss. (Def. Mem. 1.) The Complaint alleges that the covered loss, including the items and windows the Award did not decide, exceeds the $17,720 deductible (Compl. ¶¶ 35, 52), and that allegation is taken as true. Count II seeks declarations on the same questions (Compl. ¶ 57); for the same reasons, it presents a justiciable controversy under Minn. Stat. ch. 555. Defendant offers no separate argument against it.
 
 ### II. The Complaint states a claim for relief concerning the Award (Count III): the Award does not preclude Count I as to what it did not decide, any ambiguity calls for clarification, and the grounds for vacatur are pleaded with specific facts.
 
-Count III asks for a declaration that the Award does not preclude Count I (Compl. ¶ 63); in the alternative, modification or correction of the Award to supply the itemization the statute requires (¶ 64); in the further alternative, remand to the Panel for clarification (¶ 65); and only as a final alternative, vacatur (¶ 66). Defendant argues only against vacatur. It does not address non-preclusion, modification, or clarification at all.
+Count III asks for a declaration that the Award does not preclude Count I (Compl. ¶ 63); in the alternative, modification or correction of the Award to supply the itemization the statute requires (¶ 64); in the further alternative, remand to the Panel for clarification (¶ 65); and only as a final alternative, vacatur (¶ 66). Defendant argues against modification and vacatur. (Def. Mem. 11–13.) It does not address clarification at all, and on non-preclusion it offers only the conclusion that the Award resolved the claim "in its entirety," without saying what the Award decided.
 
 #### A. The Award does not preclude Count I as to anything it did not itemize or decide.
 
-Plaintiffs do not contend that the Award is void. The Award binds Defendant as far as it went, including the Panel's finding that hail caused the damage to the awarded windows. (Compl. ¶ 63.) But the statute gives determinative effect only to "an award in writing, so itemized," Minn. Stat. § 65A.01, subd. 3, and for the reasons in Part I, this Award decided nothing about the unsubmitted items, the windows it does not address, coverage, or Defendant's handling of the claim. As to those, it does not preclude Count I.
+Plaintiffs do not contend that the Award is void. The Award binds Defendant as far as it went, including the Panel's finding that hail caused the damage to the awarded windows. (Compl. ¶ 63.) But the statute gives determinative effect only to "an award in writing, so itemized," Minn. Stat. § 65A.01, subd. 3, and for the reasons in Part I, this Award decided nothing about the unsubmitted items, the windows it does not address, or coverage. As to those, it does not preclude Count I.
 
 #### B. If the Award is ambiguous, the remedy is clarification by the Panel.
 
@@ -183,17 +176,17 @@ Courts applying Minnesota law have used this remedy in hail cases like this one.
 
 #### C. Alternatively, the Court may modify or correct the Award to supply the itemization the statute requires.
 
-In the alternative, Plaintiffs ask the Court to modify or correct the Award to state separately the actual value and loss to each item, as Minn. Stat. § 65A.01, subd. 3 requires. (Compl. ¶ 64.) Although the Uniform Arbitration Act no longer governs appraisals, "*Oliver* did not eliminate a district court's authority to modify an appraisal award." *Blueberry Bowl, LLC v. Midwest Fam. Mut. Ins. Co.*, No. A23-0739, 2023 WL 4043806, at *2 (Minn. App. June 13, 2023) (order) (noting that *Oliver*, 939 N.W.2d at 753–54, remanded for the district court to determine whether an appraisal award should be modified to include preaward interest). Defendant does not address this relief. **[LAWYER Q3: *Blueberry Bowl* is a nonprecedential special-term order (verified against the original; see `Citation_Verification_2026-12-13.md`); keep modification, and confirm the Westlaw pin *2?]**
+In the alternative, Plaintiffs ask the Court to modify or correct the Award to state separately the actual value and loss to each item, as Minn. Stat. § 65A.01, subd. 3 requires. (Compl. ¶ 64.) Although the Uniform Arbitration Act no longer governs appraisals, "*Oliver* did not eliminate a district court's authority to modify an appraisal award." *Blueberry Bowl, LLC v. Midwest Fam. Mut. Ins. Co.*, No. A23-0739, 2023 WL 4043806, at *2 (Minn. App. June 13, 2023) (order) (noting that *Oliver*, 939 N.W.2d at 753–54, remanded for the district court to determine whether an appraisal award should be modified to include preaward interest). Defendant responds only that the Uniform Arbitration Act's modification grounds do not apply after *Oliver* (Def. Mem. 11), but Plaintiffs do not rely on that Act, and *Oliver* did not remove the Court's authority to modify. **[LAWYER Q3: *Blueberry Bowl* is a nonprecedential special-term order (verified against the original; see `Citation_Verification_2026-12-13.md`); keep modification, and confirm the Westlaw pin *2?]**
 
 #### D. The Complaint pleads specific facts supporting each ground for vacatur.
 
 Vacatur is pleaded only as the final alternative. (Compl. ¶ 66.) Defendant says the Complaint "fails to set forth any facts which would demonstrate fraud, malfeasance, misfeasance or wrongdoing by the appraisal panel members." (Def. Mem. 13.) That is not so. Defendant's own memorandum identifies two grounds for setting aside an award: where "the appraisal panel exceeded the scope of its authority," and where the award results from "fraud, misfeasance, malfeasance or wrongdoing." (Def. Mem. 12 (citing *Second Chance*, 827 N.W.2d at 770, and *Mork v. Eureka-Security Fire & Marine Ins. Co.*, 230 Minn. 382, 42 N.W.2d 33 (1950)).) The Complaint pleads facts supporting both, and a third ground Minnesota law also recognizes.
 
-*The Panel exceeded its authority.* The Complaint alleges that the Panel left out the dining-room window on a prior-payment ground, and any other window on an exclusion, which are coverage questions, not the amount of loss. (Part I.A; Compl. ¶¶ 37, 50, 62.)
+**The Panel exceeded its authority.** The Complaint alleges that the Panel left out the dining-room window on a prior-payment ground, and any other window on an exclusion, which are coverage questions, not the amount of loss. (Part I.A; Compl. ¶¶ 37, 50, 62.)
 
-*Misfeasance in the conduct of the appraisal.* Plaintiffs do not complain that the amount awarded is too low. They allege that the Panel did not perform the task the statute and the Policy assign to it: it identified two windows only by undefined codes, stated one combined figure, described no damage, merged the two siding items into a single $0 line while marking hail as their cause, and produced no report, estimate, or methodology. (Part I.B; Compl. ¶¶ 33–34, 60–62.)
+**Misfeasance in the conduct of the appraisal.** Plaintiffs do not complain that the amount awarded is too low. They allege that the Panel did not perform the task the statute and the Policy assign to it: it identified two windows only by undefined codes, stated one combined figure, described no damage, merged the two siding items into a single $0 line while marking hail as their cause, and produced no report, estimate, or methodology. (Part I.B; Compl. ¶¶ 33–34, 60–62.)
 
-*No reasonable opportunity to present evidence.* In appraisals under insurance policies, "the parties are entitled to be heard and to an opportunity to present evidence." *Dufresne v. Marine Ins. Co.*, 157 Minn. 390, 196 N.W. 560 (1923) (affirming judgment setting aside an appraisal award); *see Schoenich v. Am. Ins. Co.*, 109 Minn. 388, 124 N.W. 5 (1910). Plaintiffs asked to communicate with the Panel before the appraisal but were never given the opportunity, and the Panel produced no report showing what it considered. (Compl. ¶¶ 34, 66.) Plaintiffs' windows were leaking, as Defendant itself had observed, but with no opportunity to address the Panel, Plaintiffs could not put that evidence before it. (Compl. ¶¶ 13, 18, 40, 66.) If the motion is converted, the record would also show that no Panel member came inside the home to see the leaking windows. (Part V.B, item 6.)
+**No reasonable opportunity to present evidence.** In appraisals under insurance policies, "the parties are entitled to be heard and to an opportunity to present evidence." *Dufresne v. Marine Ins. Co.*, 157 Minn. 390, 196 N.W. 560 (1923) (affirming judgment setting aside an appraisal award); *see Schoenich v. Am. Ins. Co.*, 109 Minn. 388, 124 N.W. 5 (1910). Plaintiffs asked to communicate with the Panel before the appraisal but were never given the opportunity, and the Panel produced no report showing what it considered. (Compl. ¶¶ 34, 66.) Plaintiffs' windows were leaking, as Defendant itself had observed, but with no opportunity to address the Panel, Plaintiffs could not put that evidence before it. (Compl. ¶¶ 13, 18, 40, 66.) If the motion is converted, the record would also show that no Panel member came inside the home to see the leaking windows. (Part V.B, item 3.)
 
 *Mork* requires the challenger to establish its ground "by clear allegations and proof." (Def. Mem. 12–13.) The allegations here are clear and specific; proof comes after discovery, because the facts are not in Plaintiffs' hands. The umpire produced no report, and Defendant told Plaintiffs to ask their appraiser why most windows were omitted. (Compl. ¶¶ 34, 39.) Defendant itself is now subpoenaing the files of both appraisers and the umpire. (Lu Decl. Ex. 1.) And even if the vacatur allegations were insufficient, Counts I and II, and the rest of Count III, would remain.
 
@@ -220,32 +213,30 @@ Defendant's summary-judgment argument rests on two propositions. A defendant is 
 
 1. **The standard assumes discovery is complete.** Summary judgment should be avoided where further inquiry into the facts would assist in applying the law. *See Donnay v. Boulware*, 275 Minn. 37, 45, 144 N.W.2d 711, 716 (1966). Discovery here does not close until March 15, 2027. No deposition has been taken, and expert disclosures are not yet due. (Sched. Order ¶ 3.)
 2. **Defendant identifies no element and cites no record.** A motion for summary judgment must identify each claim or defense, or part of one, on which judgment is sought. Minn. R. Civ. P. 56.01. As shown in the Legal Standard above, the movant bears the initial burden. Defendant does neither. Its memorandum also omits the statement of issues and the list of record documents that Minn. Gen. R. Prac. 115.03(d) requires.
-3. **Defendant's own exhibits contain proof on each element of Count I.** The record Defendant filed shows:
+3. **Defendant's own exhibits contain proof on each element of Count I.** The record shows:
    - the insurance contract (Def. Ex. A);
-   - hail as the cause of loss (Def. Ex. F; Answer ¶ 32);
+   - hail as the cause of loss (Def. Ex. F; Answer ¶ 32; Def. Resp. RFA 20);
    - dents, marks, and indentations at windows across the home, beyond the two awarded (Def. Ex. C);
-   - non-payment (Compl. ¶ 35); and
+   - non-payment, for which the deductible is the only reason Defendant gives (Compl. ¶ 35; Def. Resp. RFA 22);
+   - an Award Defendant's own adjuster could not interpret: Defendant asked the appraisers for "an itemized estimate upon which the award is based," the umpire provided none, and its adjuster later wrote that "the appraiser may know what the notations are on the award. GA could not assume" (FIE 0308–0310; FIE 1652; FIE 2292–2293); and
    - claimed damages above the deductible (Compl. ¶¶ 30, 52).
 
    That record does not reflect "the complete lack of proof." The disputed facts in Part V.B add more.
 4. **Preclusion is Defendant's defense, and Defendant bears the burden of proving it.** *Lubbers* concerns the elements of a plaintiff's claim. Whether the Award decided the windows and items it does not mention is a matter of Defendant's defense. A party relying on a defense must prove it. An insurer relying on an exclusion bears the burden of proving it. *SCSC Corp. v. Allied Mut. Ins. Co.*, 536 N.W.2d 305, 313 (Minn. 1995), *overruled on other grounds by Bahr v. Boise Cascade Corp.*, 766 N.W.2d 910 (Minn. 2009). Defendant offered no evidence of what the Panel evaluated: no declaration from any Panel member, and not the Panel's files, which Defendant is still subpoenaing.
-5. **Where an element turns on facts held by the Panel or by Defendant, a continuance is warranted.** That includes the grounds for vacatur. Trial courts should grant continuances liberally, particularly when the party opposing summary judgment has had insufficient time to complete discovery. *Rice v. Perl*, 320 N.W.2d 407, 412 (Minn. 1982). There is a presumption in favor of granting a continuance to allow sufficient time for discovery, and the question is whether the party seeking it has been diligent. *Cargill Inc. v. Jorgenson Farms*, 719 N.W.2d 226, 231 (Minn. App. 2006). Plaintiffs have been: they served discovery promptly, narrowed their requests, and obtained this Court's order of November 19, 2026 requiring Defendant to answer fifteen requests for admission. (Def. Mem. 13 & n.3.)<sup>1</sup>
+5. **Where an element turns on facts held by the Panel or by Defendant, a continuance is warranted.** That includes the grounds for vacatur. Trial courts should grant continuances liberally, particularly when the party opposing summary judgment has had insufficient time to complete discovery. *Rice v. Perl*, 320 N.W.2d 407, 412 (Minn. 1982). There is a presumption in favor of granting a continuance to allow sufficient time for discovery, and the question is whether the party seeking it has been diligent. *Cargill Inc. v. Jorgenson Farms*, 719 N.W.2d 226, 231 (Minn. App. 2006). Plaintiffs have been: they served discovery promptly, narrowed their requests, and obtained this Court's order of November 19, 2026 requiring Defendant to answer fifteen requests for admission. (Def. Mem. 13 & n.3.)<sup>2</sup>
 
-<sup>1</sup> These decisions apply the continuance provision formerly numbered Rule 56.06, now Rule 56.04 (amended effective July 1, 2018).
+<sup>2</sup> These decisions apply the continuance provision formerly numbered Rule 56.06, now Rule 56.04 (amended effective July 1, 2018).
 
 #### B. Disputed material facts (Minn. Gen. R. Prac. 115.03(d)) — *excluded from the page limit*
 
-1. **Whether the Panel decided anything beyond the three submitted items.** Defendant's own claim notes, written when it accepted appraisal, state: "The request lists the disputes as the windows, siding, and paint siding. The interior damages are not listed." (FIE 1818; FIE 2154.) Defendant admits that the Demand did not list downspouts, gutters, or exterior doors. (Def. Resp. RFA 13.)
-2. **Whether the Award identifies its windows.** Defendant asked the appraisers to provide "an itemized estimate upon which the award is based." (FIE 0308–0310.) The umpire provided none. (FIE 1652; FIE 2292.) The day after Defendant applied the deductible, its adjuster wrote that "the appraiser may know what the notations are on the award. GA could not assume." (FIE 2293.)
-3. **Hail causation and the reason for non-payment on the awarded windows.** Defendant admits that it is bound by the Award, and that the deductible is the only reason it has paid nothing for those windows. (Def. Resp. RFA 20, 22.)
-4. **What the Panel received.** After the umpire "requested claim docs," Defendant's appraiser emailed him Defendant's "coverage letter, engineering report, demand estimate, weather report, prior claim report." (FIE 2338.) Plaintiffs' appraiser wrote that he was "unable to retrieve or view any documents" Defendant sent. (FIE 1629.) Defendant does not yet have the Panel's files and has said it will subpoena them. (Lu Decl. Ex. 1.)
-5. **What caused the dents on the windows the Award does not address.** Defendant's engineer attributed them to a prior hail claim, to blunt objects, or to installation. (Def. Ex. C.) Several facts dispute that:
+1. **What the Panel received.** After the umpire "requested claim docs," Defendant's appraiser emailed him Defendant's "coverage letter, engineering report, demand estimate, weather report, prior claim report." (FIE 2338.) Plaintiffs' appraiser wrote that he was "unable to retrieve or view any documents" Defendant sent. (FIE 1629.) Defendant does not yet have the Panel's files and has said it will subpoena them. (Lu Decl. Ex. 1.)
+2. **What caused the dents on the windows the Award does not address.** Defendant's engineer attributed them to a prior hail claim, to blunt objects, or to installation. (Def. Ex. C.) Several facts dispute that:
    - Defendant's 2020 inspection identified dents on only two window units. (FIE 1782–1783, 1790–1791.)
    - The same kind of dents appear on downspouts and flashing installed after 2021. (FIE 0194–0303 at A-92, A-93, A-98, A-99, A-103.)
    - The engineer photographed dents on upper-level windows and drip caps on several sides of the home. (*Id.* at A-45, A-64, A-119, A-134, A-149, A-156, A-159, A-160, A-162, A-163, A-206.)
 
    Resolving this dispute requires expert evidence, which is due March 15, 2027. (Sched. Order ¶ 3.)
-6. **Whether the Panel evaluated the windows' condition, including the leaks.**
+3. **Whether the Panel evaluated the windows' condition, including the leaks.**
    - More than fourteen windows, on every side and level of the home, leak. Plaintiffs first noticed the leaking in August 2024, within weeks of the storm. (Lu Decl. ¶ __ [list windows by room]; Compl. ¶¶ 13, 40.)
    - Defendant's own vendor photographed the interior in August 2024; Defendant's claim note records that the first photographs from that vendor were "only interior photos" (FIE 2177). Defendant's September 3, 2024 letter states that "interior water damage around your windows was observed." (Compl. ¶ 18.)
    - A leak through a window is evidence of the window's own condition, and "Windows" was the first item submitted for appraisal. (Def. Ex. D.)
@@ -253,8 +244,8 @@ Defendant's summary-judgment argument rests on two propositions. A defendant is 
    - Compare Def. Supp. Resp. RFA 60 ("all windows of The Property were inspected by FIE's appraiser for damage").
 
    Any interior damage the leaks caused is a separate matter that was not submitted. (FIE 1818: "The interior damages are not listed.")
-7. **The dining-room exclusion.** Before the appraisal, Defendant's own review of the prior claims concluded: "It appears no overlapping to this loss." (FIE 1818.) **[Lawyer to weigh: this invites FIE 1793–1803, which shows that the 2020 claim also paid "2 EA" windows.]**
-8. **What Defendant's adjuster saw on September 6, 2024.** Defendant admits that its adjuster's handwritten notes from that inspection were destroyed. (Def. Supp. Resp. RFA 94.)
+4. **The dining-room exclusion.** Before the appraisal, Defendant's own review of the prior claims concluded: "It appears no overlapping to this loss." (FIE 1818.) **[Lawyer to weigh: this invites FIE 1793–1803, which shows that the 2020 claim also paid "2 EA" windows.]**
+5. **What Defendant's adjuster saw on September 6, 2024.** Defendant admits that its adjuster's handwritten notes from that inspection were destroyed. (Def. Supp. Resp. RFA 94.)
 
 #### C. Rule 56.04
 
@@ -349,6 +340,7 @@ All exhibits masked. Facts still needed from Plaintiffs: which windows leak, by 
 - Also: review the citation-verification notes (`Citation_Verification_2026-12-13.md`).
 
 **Before filing, check:**
+- Footnote 1 (§ I) cites *Columbia Casualty*: confirm 814 N.W.2d 33 and that the opinion is published (precedential).
 - Prieve photograph numbers against FIE 0194–0303. Describe them as "dents, marks, and indentations," never as "25 windows with dents."
 - The Answer's index number and the motion's index number.
 - Citations verified 12/13/2026 and re-checked in context 12/16 (see `Citation_Verification_2026-12-13.md`). Still open: *Thiele* 583 (from FIE's counsel's own *Hardy* brief); *Second Chance* 770–72 (770 from Def. Mem. 12; a D. Minn. decision cites 772 for the holding); *Columbia Casualty* pin page for the alternative-pleading holding; Exhibit C pages FIE 0684/0686 (found by OCR; check against the exhibit). Confirmed 12/16 from Westlaw copies: *Blueberry Bowl* at *2, *Rymer* at 1162–64.
