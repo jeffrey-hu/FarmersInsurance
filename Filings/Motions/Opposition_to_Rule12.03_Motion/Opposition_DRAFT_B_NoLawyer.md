@@ -12,6 +12,7 @@
 > - **Citations verified 12/13/2026** against the opinions, statutes, and rules; see `Citation_Verification_2026-12-13.md` in this folder.
 > - **Added 12/12** from the MCRO and case research (`LegalReferences/MCRO_FIE_Cases/Analysis_2026-12-12.md`; `OffenseStrategies/Jan6Hearing/Similar_MN_Cases_and_Briefs_2026-12-12.md`). All of these authorities have since been checked; see the citation-verification bullet above.
 > - **Not in the brief, for the hearing only:** *Creekwood Rental Townhomes v. Kiln Underwriting* (D. Minn. 2014) refused a second appraisal as a "do-over." If Defendant raises it in reply or at argument: the items there were submitted and not proven; ours were never submitted, and we ask the Court, not a second panel, to decide them. *Bjorklund Cos. v. Auto-Owners* (Minn. App. 2015, unpublished) goes only to vacatur.
+> - **Jury demand left out on purpose (12/17/2026).** Summary judgment does not infringe the jury right (it decides only that nothing is left for a jury to try), and arguing that a jury decides causation, what the Panel evaluated, or the amount of loss would conflict with the Count III request to remand to the Panel and with *Quade*. The non-conversion request is in the Record Before the Court and the Part V lead-in instead.
 > - **Before filing:** see the checklist at the end of the Appendix.
 
 ---
@@ -97,7 +98,7 @@ No depositions have been taken. Discovery closes, and expert disclosures are due
 
 ## RECORD BEFORE THE COURT
 
-Plaintiffs rely only on the Complaint and Defendant's Exhibits A, C, D, and F, and address Exhibit E only because Defendant relies on it. Exhibit 1 to the Lu Declaration is offered only on the motion to stay. Defendant's Exhibits G through L, and paragraphs 8 through 10 of counsel's affidavit, concern only the motion to stay; Plaintiffs ask the Court to exclude them when it decides the motion for judgment on the pleadings.
+Plaintiffs rely only on the Complaint and Defendant's Exhibits A, C, D, and F, which the Complaint references, so considering them does not convert the motion. Exhibit E, a retainer form, is not referenced in the Complaint; Plaintiffs address it only because Defendant relies on it, and ask the Court to disregard it. Defendant's Exhibits G through L, paragraphs 8 through 10 of counsel's affidavit, and Exhibit 1 to the Lu Declaration concern only the motion to stay. The Rule 56.04 Declaration is offered only if the Court treats the motion as one for summary judgment. Plaintiffs ask the Court to decide the motion under Rule 12.03 and not to treat it as one for summary judgment.
 
 ## LEGAL STANDARD
 
@@ -131,7 +132,7 @@ An appraisal panel decides the amount of loss, including its cause, for what the
 
 **Prior payment and exclusions.** The front dining-room window has three sashes, and Defendant's 2020 claim paid for one. The window is not in the Award; the only reason given is Defendant's appraiser's statement that its damage "was from the prior claim." (Compl. ¶ 37.) Whether a payment for one sash bars recovery for new damage to two never-paid sashes is a question of coverage and offset, not causation. (Compl. ¶¶ 37, 50, 62.) Defendant relies on the principle that appraisers may decide questions "involved as mere incidents to a determination of the amount of loss." (Def. Mem. 12 (quoting *Quade*).) That principle lets the Panel decide what caused the damage. But the Award does not find that the dents on the other two sashes pre-dated the storm, and the Complaint alleges they are new. (Compl. ¶¶ 37, 62.) The same is true of any window the Panel saw but did not award. Defendant denied the claim on exclusions, including wear and tear and marring. (Compl. ¶ 19.) If the Panel left out a window on any such ground, it decided coverage, not cause, and that question remains for the Court. The Award does not say. (Compl. ¶¶ 50, 65(d)(iv).)
 
-**Plaintiffs' appraiser's signature.** Defendant repeatedly stresses that "Plaintiffs' own appraiser" signed the Award. (Def. Mem. 4, 5, 13.) But each appraiser must be "competent and disinterested, independent" (Def. Ex. A at FIE 0031), and a signature by two Panel members fixes the amount of loss only for what was submitted. It is not a concession by Plaintiffs that the Award decided anything more. Taken as true, Plaintiffs did not even select him; he was selected and retained through their contractor. (Compl. ¶ 31.) Nor could the retainer form's statement that "a representative (not the appraiser) will present the claim" (Def. Ex. E) relieve the Panel of its duty to state value and loss for each item.
+**Plaintiffs' appraiser's signature.** Defendant repeatedly stresses that "Plaintiffs' own appraiser" signed the Award. (Def. Mem. 4, 5, 13.) But each appraiser must be "competent and disinterested, independent" (Def. Ex. A at FIE 0031), and a signature by two Panel members fixes the amount of loss only for what was submitted. It is not a concession by Plaintiffs that the Award decided anything more. Taken as true, Plaintiffs did not even select him; he was selected and retained through their contractor. (Compl. ¶ 31.) Even if considered, the retainer form's statement that "a representative (not the appraiser) will present the claim" (Def. Ex. E) could not relieve the Panel of its duty to state value and loss for each item.
 
 #### B. The Award is not itemized as the law requires and does not address the windows dented after 2020.
 
@@ -205,7 +206,7 @@ If the Court finds any part of the Complaint deficient, Plaintiffs ask for leave
 
 ### V. Summary judgment, if considered, must be denied or continued because Defendant offers no evidence and discovery remains open.
 
-*Plaintiffs' primary position is that the motion should be decided on the pleadings. What follows applies only if the Court treats the motion as one for summary judgment.*
+*Plaintiffs ask the Court not to convert the motion. If it does, summary judgment must be denied or continued for the reasons below.*
 
 #### A. Defendant has not shown the absence of a genuine issue of material fact.
 
@@ -298,6 +299,6 @@ Plaintiffs acknowledge that sanctions may be imposed under Minn. Stat. § 549.21
 - Optional: add a Table of Authorities (Gen. R. Prac. 115.03(d) does not require one).
 - Delete the drafter's notes, all LAWYER tags, and every bracketed note.
 - Decide Count IV and fill its placeholders (Introduction, Issues, § III, Conclusion, proposed order).
-- File and serve an **Appendix of Non-Reporter Authorities** with the brief (a legal appendix, not evidence): the *Blueberry Bowl* order (Westlaw printout showing the *2 page, `LegalReferences/MCRO_FIE_Cases/BlueberryBowl.pdf`), the *Clover Leaf* order (D. Minn. 18-cv-2838, Doc. 40), and Defendant's *Guntapalli* petition (Index #9). Give the same set to Kennedy and Baskfield when serving.
+- File and serve a short **Appendix of Non-Reporter Authorities** with the brief (a legal appendix, not evidence): the *Blueberry Bowl* order (Westlaw printout showing the *2 page, `LegalReferences/MCRO_FIE_Cases/BlueberryBowl.pdf`) and *Fenske v. Integrity*, 2023 WL 186595 (Westlaw printout from the library visit); optionally the *Clover Leaf* order (D. Minn. 18-cv-2838, Doc. 40, free on Justia). Do **not** attach Defendant's *Guntapalli* petition: it is Defendant's statement in another case, not legal authority, and attaching it could be called a matter outside the pleadings; cite it by case and index number only. Give the same appendix to Kennedy and Baskfield when serving.
 - Pay the response fee (budget $100).
 - File in person at Civil Filing, Hennepin County Government Center, Room C-332 (not with Judge Anderson; Sched. Order ¶ 12(a)(ii)), and serve by email the same day, by **12/23/2026** (target 12/21). Paper filing: double-spaced, one side only, single staple upper left, no cover (Gen. R. Prac. 6.01–6.03).
