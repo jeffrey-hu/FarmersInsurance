@@ -349,4 +349,29 @@ Old Ints. 5 and 13 asked the same per-item question twice. They are now a single
 
 ---
 
+## Decision 12: Count IV (Consumer Fraud Act) — Ask for Voluntary Dismissal Without Prejudice
+
+**Decided:** December 20, 2026 · **Analysis:** `Filings/Motions/Opposition_to_Rule12.03_Motion/Count_IV_Proposal_2026-12-18.md`
+
+### What we do
+In the opposition to Defendant's Rule 12.03 motion, Plaintiffs ask the Court to dismiss Count IV **without prejudice** under Minn. R. Civ. P. 41.01(b) (alternatively Rule 15.01), and the proposed order says so. Argument III states the request; the Introduction, Conclusion (item 5) and proposed order (item 4) match; the pleadings motion is opposed only as to Counts I–III.
+
+### Why
+1. **The sale requirement.** § 325F.69 reaches deception "in connection with the sale of any merchandise." Every act in Complaint ¶ 69 is post-loss claim handling; the only sale pleaded (¶ 70) is the 10/22/2023 renewal, before the loss. No Minnesota appellate case applies the Act to post-sale claim handling; *Villanueva v. GEICO* (Minn. App. Oct. 12, 2026, nonprecedential) affirmed dismissal of a claim-handling Consumer Fraud Act count (a third-party claimant's).
+2. **Nothing outside the Complaint.** Plaintiffs renewed in 2024, 2025 and 2026, which would strengthen a renewal theory, but those renewals are not pleaded and are not used.
+3. **Other risks of defending:** particularity under Rule 9.02 (*Baker v. Best Buy*, 2012); ¶ 26's "supervisor level" undercuts "institutional"; no attorney fees for pro se plaintiffs; damages largely duplicate Count I.
+4. **Why Rule 41.01(b), not "do not oppose."** A court-ordered voluntary dismissal is without prejudice unless the order says otherwise (Rule 41.01(b); *Butts ex rel. Iverson*, 802 N.W.2d 839, 841 (Minn. App. 2011)). A dismissal on Defendant's motion is an adjudication on the merits unless the order says otherwise (Rule 41.02(c); see *Isleman v. Public Storage*, A20-0092 (Minn. App. 2020) (nonprecedential), where a silent order barred repleading a Consumer Fraud Act claim).
+5. **Risk addressed.** *Butts* reversed a voluntary dismissal that stripped the defendant of a permanent defense while its dispositive motion was pending. Here Defendant loses no defense: its sale-requirement argument stays available against any amended claim. Argument III says so.
+
+### Preserved
+- Leave to amend if discovery shows conduct tied to a sale or renewal (Part IV).
+- Claim-handling conduct for the § 604.18 motion (`OffenseStrategies/Motions/SummaryJudgment/SJ_Opposition_Notes.md` § 5).
+- Not done (Bill's call): asking Defendant's counsel to stipulate to the dismissal (Rule 41.01(a)).
+
+---
+
+---
+
 *Last updated: 2026-11-12 — **Decision 11 added** (joinder deadline of 11/16/2026: let it pass, no motion to join or extend; keep RFAs 113–115, 128, 129 in the ¶ 4 relief and offer a trade on the conference call, excluding the answered Nos. 4–12). Previously: 2026-11-11 — **Decision 10 added** (restricted identifiers; operative Complaint is the 7/20/2026 redacted version). Previously: 2026-09-20 — **Interrogatories SERVED 9/20/2026 at 2:43 p.m.; answers due 10/20/2026** (`Filings/Discovery/Service_Log.md` Row 2). Earlier the same day: **Decision 8 added** (canonical certificate of service; no sworn-affidavit preamble; §4 of `Filings/Document_Formatting_Standard.md` is the source), with a companion rule putting the two Plaintiffs' signature blocks side by side (§3) and the page-break-in-an-empty-paragraph hazard recorded. Also: service dates set to September 20, 2026 for both remaining First Set sets (both answers due October 20, 2026); RFA count corrected to Nos. 1–185 in sections A–V; the Tomes-signature requests renumbered to Nos. 23–24; the Interrogatories' Rule 33.01(a) blocker marked superseded in place. Earlier: 2026-09-18 — Decision 7 added (with same-day addendum holding old Int. 2) (Interrogatory No. 1 re-anchored; award-scope contention held for the Second Set; RFAs 205–207 added). Decision 4's note that the Interrogatories are blocked by the Rule 33.01(a) certification is **superseded** — that paragraph was deleted September 17, 2026.*
+
+*Last updated: 2026-12-20 — **Decision 12 added** (Count IV: ask for voluntary dismissal without prejudice under Rule 41.01(b)).*
