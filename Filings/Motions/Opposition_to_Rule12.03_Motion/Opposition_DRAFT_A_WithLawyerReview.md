@@ -49,33 +49,37 @@ Defendant's motion should be denied as to Counts I through III, and its request 
 
 *(These facts come from the Complaint, which is taken as true, from Defendant's Answer, and from documents the Complaint references.)*
 
-### A. Defendant's own inspectors documented hail damage across the home.
+### A. Defendant's handling of the claim.
 
-Defendant insures Plaintiffs' Eden Prairie home under Policy XXXXX-49-65, which covers hail. (Compl. ¶¶ 4, 9–10.) Severe thunderstorms with hail crossed the Twin Cities on July 13–14, 2024. (Compl. ¶ 12.) On August 13, 2024, before Plaintiffs opened a claim, a contractor inspected the home and identified dents on the windows. (Compl. ¶ 13.) On September 6, Defendant's own senior claim adjuster inspected the home, observed dents on multiple windows, and measured the windows. (Compl. ¶¶ 16, 41(a).) On October 9, Defendant's engineer documented "dents, marks, and indentations across at least twenty-five distinct windows, plus a sliding door." He also photographed dented downspouts on three sides of the home, dented flashing at the deck, and a dented door screen. (Compl. ¶¶ 17, 49.) Defendant's own denial letter acknowledged "interior water damage around your windows." Plaintiffs had discovered the leaks on August 9, 2024, and the windows were still leaking in October 2025. (Compl. ¶¶ 13, 18, 40.)
+Defendant insures Plaintiffs' Eden Prairie home under Policy XXXXX-49-65, which covers hail. (Compl. ¶¶ 4, 9–10.) Severe thunderstorms with hail crossed the Twin Cities on July 13–14, 2024. (Compl. ¶ 12.)
+
+Defendant denied the claim on September 3, 2024, stating that "[t]here were no other damages observed," although the same letter acknowledged "interior water damage around your windows." (Compl. ¶ 18.) Three days later, Defendant's own senior claim adjuster inspected the home, observed dents on multiple windows, and measured the windows. (Compl. ¶¶ 16, 41(a).) Defendant then limited its engineer's assignment to "windows only" (Compl. ¶ 22(a)) and, on November 4, 2024, denied the claim again, citing six exclusions, including wear and tear and marring, based on his report. (Compl. ¶ 19; Def. Ex. C.) Defendant adopted the report's statement that "the most recent hail in Eden Prairie reported in 2020." (Compl. ¶ 20.) On February 3, 2025, Defendant's field claim supervisor told Plaintiffs that Defendant would not review any evidence or documents from them unless they came from an engineer. (Compl. ¶ 24.)
+
+After the Award, Defendant described the awarded windows three different ways (Compl. ¶ 36), applied the $17,720 deductible, paid nothing, and, when Plaintiffs asked why most of their damaged windows were left out, told them to ask their appraiser. (Compl. ¶¶ 35, 39.)
+
+### B. Defendant's own engineer documented hail damage across the home.
+
+On August 13, 2024, before Plaintiffs opened a claim, a contractor inspected the home and identified dents on the windows. (Compl. ¶ 13.) On October 9, Defendant's engineer documented "dents, marks, and indentations across at least twenty-five distinct windows, plus a sliding door." He also photographed dented downspouts on three sides of the home, dented flashing at the deck, and a dented door screen. (Compl. ¶¶ 17, 49.) Plaintiffs had discovered leaks around the windows on August 9, 2024, and the windows were still leaking in October 2025. (Compl. ¶¶ 13, 40.)
 
 Defendant's own records also show the windows' condition before the storm. After a 2020 hail claim, Defendant inspected the home on October 13, 2020. It found hail dents on two window units and identified no other dented sash or window anywhere on the home. (Compl. ¶ 23(a)–(b).) The gutters and downspouts were replaced after September 13, 2021, and they too are now dented. (Compl. ¶¶ 22(c), 49(b).)
 
-### B. The Panel was asked to decide only three items, as Defendant agrees.
+### C. The Panel was asked to decide only three items, as Defendant agrees.
 
 On August 3, 2025, Plaintiffs' contractor, Pure Construction, filed a demand for appraisal on their behalf (the "Demand"), with Plaintiffs' sworn proof of loss claiming $310,000. (Compl. ¶ 30.) The Demand listed three "items to be considered by the appraisal panel": "Windows," "Siding (repaint)," and "Siding (R&R)." (Def. Ex. D; Compl. ¶ 30.) Defendant admits this. (Answer ¶ 30.) The Demand did not list downspouts, flashing, or doors. (Compl. ¶ 49(b).)
 
-### C. Plaintiffs did not choose their appraiser and were given no opportunity to address the Panel.
+### D. Plaintiffs did not choose their appraiser and were given no opportunity to address the Panel.
 
 Plaintiffs' appraiser, John Foster, was selected and retained through Pure Construction. Plaintiffs did not select, interview, or vet him. (Compl. ¶ 31.) Plaintiffs asked to communicate with the Panel before the appraisal but were never given the opportunity. (Compl. ¶ 66.)
 
-### D. The Award is not itemized.
+### E. The Award is not itemized.
 
 The Award has three lines, each marked "Hail" in a "Causation" column: "Siding & Paint," $0; "Windows F1.7 B1.2," $12,800 replacement cost and $6,400 actual cash value; and "Debris," $0. (Def. Ex. F.) It does not define "F1.7" or "B1.2," describes no damage, gives one figure for both window designations, and combines the two submitted siding items into one line. (Compl. ¶¶ 33, 61.) The umpire produced no report or estimate. (Compl. ¶ 34.) Defendant itself has placed the rear awarded window first in the dining room, then in the family room, then in the dining room again. (Compl. ¶ 36; Answer ¶ 36.)
 
-### E. The Award is silent on most of the windows.
+### F. The Award is silent on most of the windows.
 
 The Award says nothing about the other dented windows, including a two-sash garage window that appears in no inspection or appraisal record. (Compl. ¶¶ 33, 38, 49(a).) It also omits the front dining-room window, which Defendant's appraiser documented as damaged but excluded as damage "from the prior claim," although only one of its three sashes was within Defendant's 2020 payment. (Compl. ¶ 37.)
 
 The Panel's finding that hail caused the damage to the awarded windows, including B1.2 in the rear family room, where Defendant's engineer had recorded dents, is contrary to his conclusion that "no recent hail damage has occurred to windows" at the home. (Answer ¶¶ 32, 36; Compl. ¶¶ 22(g), 42; Def. Ex. C at FIE 0684, 0686.)
-
-### F. Defendant's denials and its response to the Award.
-
-Defendant denied the claim on September 3, 2024, stating that "[t]here were no other damages observed," and again on November 4, 2024, citing six exclusions, including wear and tear and marring, based on its engineer's report. (Compl. ¶¶ 18–19; Def. Ex. C.) After the Award, Defendant applied the $17,720 deductible, paid nothing, and, when Plaintiffs asked why most of their damaged windows were left out, told them to ask their appraiser. (Compl. ¶¶ 35, 39.)
 
 ### G. Procedural posture
 
@@ -123,7 +127,7 @@ An appraisal panel decides the amount of loss, including its cause, for what the
 
 **Prior payment and exclusions.** The front dining-room window has three sashes, and Defendant's 2020 claim paid for one. The window is not in the Award; the only reason given is Defendant's appraiser's statement that its damage "was from the prior claim." (Compl. ¶ 37.) Whether a payment for one sash bars recovery for new damage to two never-paid sashes is a question of coverage and offset, not causation. (Compl. ¶¶ 37, 50, 62.) Defendant relies on the principle that appraisers may decide questions "involved as mere incidents to a determination of the amount of loss." (Def. Mem. 12 (quoting *Quade*).) That principle lets the Panel decide what caused the damage. But the Award does not find that the dents on the other two sashes pre-dated the storm, and the Complaint alleges they are new. (Compl. ¶¶ 37, 62.) The same is true of any window the Panel saw but did not award. Defendant denied the claim on exclusions, including wear and tear and marring. (Compl. ¶ 19.) If the Panel left out a window on any such ground, it decided coverage, not cause, and that question remains for the Court. The Award does not say. (Compl. ¶¶ 50, 65(d)(iv).)
 
-**Plaintiffs' appraiser's signature.** Defendant repeatedly stresses that "Plaintiffs' own appraiser" signed the Award. (Def. Mem. 4, 5, 13.) But each appraiser must be "competent and disinterested, independent" (Def. Ex. A at FIE 0031), and a signature by two Panel members fixes the amount of loss only for what was submitted. It is not a concession by Plaintiffs that the Award decided anything more. Taken as true, Plaintiffs did not even select him; he was selected and retained through their contractor. (Compl. ¶ 31.) Even if considered, the retainer form's statement that "a representative (not the appraiser) will present the claim" (Def. Ex. E) could not relieve the Panel of its duty to state value and loss for each item.
+**Plaintiffs' appraiser's signature.** Defendant repeatedly stresses that "Plaintiffs' own appraiser" signed the Award. (Def. Mem. 4, 5, 13.) But each appraiser must be "competent and disinterested, independent" (Def. Ex. A at FIE 0031), and a signature by two Panel members fixes the amount of loss only for what was submitted. It is not a concession by Plaintiffs that the Award decided anything more. Even if considered, the retainer form's statement that "a representative (not the appraiser) will present the claim" (Def. Ex. E) could not relieve the Panel of its duty to state value and loss for each item.
 
 #### B. The Award is not itemized as the law requires.
 
