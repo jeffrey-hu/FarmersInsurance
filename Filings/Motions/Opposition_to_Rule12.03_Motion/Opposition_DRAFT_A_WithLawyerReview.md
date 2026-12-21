@@ -1,5 +1,5 @@
 > **DRAFTER'S NOTES — DELETE BEFORE FILING**
-> - **Version A: assumes a limited-scope lawyer reviews it by about 12/18.** It was reorganized by count on 12/14/2026: § I answers for Counts I–II (coverage, itemization, the post-2020 windows, the deductible), § II for Count III (non-preclusion, clarification, modification, vacatur), and § III asks the Court to dismiss Count IV without prejudice (Rule 41.01(b)). Compared with Version B it adds: the specific amendments; the conferral point; and a full **conditional** summary-judgment showing (§ V.B), with a Rule 115.03(d) recital of disputed facts and a conditional fact declaration.
+> - **Version A: assumes a limited-scope lawyer reviews it by about 12/18.** It was reorganized by count on 12/14/2026: § I answers for Counts I–II (coverage, itemization, the post-2020 windows, the deductible), § II for Count III (non-preclusion, clarification, modification, vacatur), and § III does not contest dismissal of Count IV but asks that any dismissal be without prejudice (Rules 41.02(c), 41.01(b)). Compared with Version B it adds: the specific amendments; the conferral point; and a full **conditional** summary-judgment showing (§ V.B), with a Rule 115.03(d) recital of disputed facts and a conditional fact declaration.
 > - Questions for the reviewing lawyer are tagged **[LAWYER Q1]–[LAWYER Q7]**.
 > - **Order of points** (Bill, 12/11):
 >   - first, ¶ 49(b) (unsubmitted items) and ¶ 61 (siding);
@@ -9,7 +9,7 @@
 >   - ¶ 53 (good faith): not argued; preserved by footnote 1 in § I (changed 12/17/2026: Minnesota treats it as a contract theory with contract damages only, and *Selective Ins. Co. v. Sela* (D. Minn. 2019) rejects it for denial-of-benefits claims; save the claim-handling story for the § 604.18 motion).
 >
 >   **Left out on purpose:** matching (¶ 51), the ¶ 65(d)(v) methodology request, and interior water and mold damage (the leaks themselves are in § V.B, item 3). Matching, incidental costs, and good faith are preserved by footnote 1 in § I.
-> - **Count IV: Plaintiffs ask for voluntary dismissal without prejudice** (§ III), decided 12/20/2026. Kept in § III rather than moved, so nothing is renumbered. Background: `Count_IV_Proposal_2026-12-18.md`.
+> - **Count IV: Plaintiffs do not contest dismissal but ask that any dismissal be without prejudice and with leave to amend** (§ III), decided 12/20/2026, reframed 12/21/2026 (a request of our own to dismiss a claim would be a dispositive motion needing 28 days' notice under Gen. R. Prac. 115.03). Kept in § III rather than moved, so nothing is renumbered. Background: `Count_IV_Proposal_2026-12-18.md`.
 > - **Citations verified 12/13/2026** against the opinions, statutes, and rules; see `Citation_Verification_2026-12-13.md` in this folder.
 > - **Added 12/12** from the MCRO and case research (`LegalReferences/MCRO_FIE_Cases/Analysis_2026-12-12.md`; `OffenseStrategies/Jan6Hearing/Similar_MN_Cases_and_Briefs_2026-12-12.md`). All of these authorities have since been checked; see the citation-verification bullet above.
 > - **Not in the brief, for the hearing only:** *Creekwood Rental Townhomes v. Kiln Underwriting* (D. Minn. 2014) refused a second appraisal as a "do-over." If Defendant raises it in reply or at argument: the items there were submitted and not proven; ours were never submitted, and we ask the Court, not a second panel, to decide them. *Bjorklund Cos. v. Auto-Owners* (Minn. App. 2015, unpublished) goes only to vacatur.
@@ -25,33 +25,25 @@
 
 ---
 
-## INTRODUCTION
+## INTRODUCTION AND STATEMENT OF THE ISSUES
 
-Plaintiffs Yibiao Lu and Jie Hu oppose Defendant's motion for judgment on the pleadings or, alternatively, summary judgment, and to stay discovery. The motion lacks legal and factual support. Its only premise is that the September 12, 2025 appraisal award (the "Award") resolved Plaintiffs' claim "in its entirety." (Def. Mem. 1, 5, 13.) The Award itself does not support that.
+Plaintiffs Yibiao Lu and Jie Hu oppose Defendant's motion for judgment on the pleadings or, alternatively, summary judgment, and to stay discovery. The Complaint pleads facts and legal grounds supporting each of Counts I through III, and Defendant's motion lacks legal and factual support.
 
-This case is about significant hail damage from the July 13, 2024 storm; Plaintiffs' sworn proof of loss claimed $310,000. (Compl. ¶ 30.) Defendant's own engineer documented dents, marks, and indentations across at least twenty-five windows and a sliding door, and dents on downspouts, deck flashing, and a door screen. (Compl. ¶¶ 17, 49.) Defendant denied the claim anyway. The motion should be denied for three reasons.
+**The damage.** The July 13, 2024 hailstorm caused significant damage to Plaintiffs' home; their sworn proof of loss claimed $310,000. (Compl. ¶ 30.) Defendant's own engineer documented dents, marks, and indentations across at least twenty-five windows and a sliding door, and dents on downspouts, deck flashing, and a door screen. (Compl. ¶¶ 17, 49.) Defendant has paid nothing. (Compl. ¶ 35.)
 
-*First, the coverage disputes are for the Court to decide, not the appraisal panel.* An appraisal panel decides only the amount of loss, including its cause. The appraisal panel (the "Panel") was never asked to decide the downspouts, flashing, or door screen. And the only reason given for leaving out the dining-room window, a 2020 payment for one of its three sashes, is a coverage question the Panel could not decide. (Compl. ¶¶ 37, 49–50.)
+**Defendant's handling of the claim.** Defendant denied the claim on September 3, 2024, stating that "[t]here were no other damages observed"; three days later, its own adjuster saw dents on multiple windows. (Compl. ¶¶ 16, 18.) It limited its engineer to "windows only," then relied on his report to deny the claim again. (Compl. ¶¶ 19, 22(a).) Its field claim supervisor then refused to review any evidence from Plaintiffs that did not come from an engineer. (Compl. ¶ 24.) After the September 12, 2025 appraisal award (the "Award"), Defendant could not consistently say which windows the Award covered, applied the $17,720 deductible, paid nothing, and would not explain why the other dented windows were left out. (Compl. ¶¶ 35–36, 39.)
 
-*Second, the Award is not itemized as the law requires.* The appraisal statute and the Policy require a separate statement for each item. The Award instead names two window designations by undefined codes, gives one combined figure, merges the two siding items into one $0 line, and describes no damage. (Compl. ¶¶ 33, 60–61.)
+The motion presents four issues.
 
-*Third, the Award does not address the windows dented after 2020.* It says nothing about the other dented windows, which Defendant attributes to its 2020 claim even though its own 2020 inspection found dents on only two window units. If the Panel treated those dents as pre-existing, that was a finding on cause. If it excluded them as wear and tear or as already paid, that was a coverage ruling for the Court. The Award does not say which. (Compl. ¶¶ 23, 33, 50.)
+1. **Do Counts I and II state claims for breach of contract and declaratory judgment?** Yes. The coverage dispute is for the Court to resolve, not the appraisal panel (the "Panel"): the downspouts, flashing, and door screen were never submitted to the Panel, and the only reason given for omitting the dining-room window, a prior payment, is a coverage question. The Award is not itemized as Minn. Stat. § 65A.01, subd. 3 requires: it names two windows by undefined codes, gives one combined figure, merges the two siding items into one $0 line, and describes no damage. And it does not address the windows dented after 2020, which Defendant attributes to its 2020 claim although its own 2020 inspection found dents on only two window units. The Award resolved none of these questions. (Part I; Compl. ¶¶ 23, 33, 37, 49–50, 60–61.)
 
-Defendant asserts that the Award resolved the claim but never says what the Award actually decided. Its legal arguments go only to modification and vacatur, and it never mentions clarification. The grounds for vacatur are pleaded in any event. Defendant offers no evidence from anyone with personal knowledge, and discovery remains open until March 15, 2027.
+2. **Does Count III state a claim for relief concerning the Award?** Yes. The Complaint seeks a declaration that the Award does not preclude Count I as to what it did not decide; alternatively, modification or clarification; and, only as a last resort, vacatur, for which it pleads specific grounds, including that Plaintiffs asked to communicate with the Panel but were never given the opportunity. Defendant never says what the Award decided and never addresses clarification. (Part II; Compl. ¶ 66.)
 
-Plaintiffs ask the Court to dismiss Count IV, their Consumer Fraud Act claim, without prejudice. (Part III.)
+3. **Has Defendant shown good cause under Minn. R. Civ. P. 26.03 to stay discovery?** No. (Part VI.)
 
-Plaintiffs therefore ask the Court to deny the rest of the motion, including the request to stay discovery.
+4. **If the motion is treated as one for summary judgment, has Defendant shown that no genuine issue of material fact exists?** No. It offers no evidence from anyone with personal knowledge, and discovery remains open until March 15, 2027. The motion should be denied or continued under Rule 56.04. (Part V.)
 
-## STATEMENT OF THE ISSUES
-
-1. Did the September 12, 2025 Award resolve Plaintiffs' claim "in its entirety," when (a) the downspouts, flashing, and door screen were never submitted to the Panel; (b) the Award identifies two window designations only by undefined codes, with one combined figure and no separate statement for each item; (c) the Award does not say why the Panel awarded nothing for the other dented windows; and (d) the only stated ground for omitting the dining-room window, a prior payment, is a coverage question for the Court?
-
-2. Does the Complaint state claims for breach of contract, declaratory relief, and relief concerning the Award, namely non-preclusion, modification, clarification, and, as a final alternative, vacatur, when Defendant does not address what the Award decided or the request for clarification?
-
-3. Has Defendant shown good cause under Minn. R. Civ. P. 26.03 to stay "further discovery"?
-
-4. If the motion is treated as one for summary judgment, has Defendant, which offers no evidence from anyone with personal knowledge, shown that no genuine issue of material fact exists while discovery remains open? If not, should the motion be denied or continued under Rule 56.04?
+Defendant's motion should be denied as to Counts I through III, and its request to stay discovery should be denied. As to Count IV, Plaintiffs do not contest dismissal, but ask that any dismissal be without prejudice and with leave to amend. (Part III.)
 
 ## STATEMENT OF FACTS
 
@@ -188,9 +180,9 @@ Vacatur is pleaded only as the final alternative. (Compl. ¶ 66.) Defendant says
 
 *Mork* requires the challenger to establish its ground "by clear allegations and proof." (Def. Mem. 12–13.) The allegations here are clear and specific; proof comes after discovery, because the facts are not in Plaintiffs' hands. The umpire produced no report, and Defendant told Plaintiffs to ask their appraiser why most windows were omitted. (Compl. ¶¶ 34, 39.) Defendant itself is now subpoenaing the files of both appraisers and the umpire. (Lu Decl. Ex. 1.) And even if the vacatur allegations were insufficient, Counts I and II, and the rest of Count III, would remain.
 
-### III. Plaintiffs ask the Court to dismiss Count IV without prejudice.
+### III. Any dismissal of Count IV should be without prejudice.
 
-Plaintiffs ask the Court to dismiss Count IV, their claim under the Consumer Fraud Act, without prejudice. Minn. R. Civ. P. 41.01(b); *see* Minn. R. Civ. P. 15.01. Court-ordered voluntary dismissals under Rule 41.01(b) are, unless otherwise stated, without prejudice. *Butts ex rel. Iverson v. Evangelical Lutheran Good Samaritan Soc'y*, 802 N.W.2d 839, 841 (Minn. App. 2011). Defendant would lose no defense: its arguments remain available against any amended claim. The case is at an early stage, discovery is open until March 15, 2027, and Plaintiffs may seek leave to amend if discovery reveals facts connecting Defendant's conduct to the sale or renewal of the Policy. If the Court instead rules on Defendant's motion as to Count IV, Plaintiffs ask that the dismissal be without prejudice and with leave to amend. (Part IV.)
+Plaintiffs do not contest dismissal of Count IV, their claim under the Consumer Fraud Act, at this stage, but ask that any dismissal be without prejudice and with leave to amend. A dismissal on Defendant's motion operates as an adjudication on the merits unless the order specifies otherwise, Minn. R. Civ. P. 41.02(c), so Plaintiffs ask that the order so specify. To the extent the Court treats this as Plaintiffs' own request, a court-ordered voluntary dismissal under Rule 41.01(b) is, unless otherwise stated, without prejudice. *Butts ex rel. Iverson v. Evangelical Lutheran Good Samaritan Soc'y*, 802 N.W.2d 839, 841 (Minn. App. 2011). Defendant would lose no defense: its arguments remain available against any amended claim. The case is at an early stage, discovery is open until March 15, 2027, and Plaintiffs may seek leave to amend under Rule 15.01 if discovery reveals facts connecting Defendant's conduct to the sale or renewal of the Policy. (Part IV.)
 
 ### IV. If any claim is insufficiently pleaded, Plaintiffs should be granted leave to amend, not dismissed with prejudice.
 
@@ -283,7 +275,7 @@ The Award did not decide the unsubmitted components, the other dented windows, o
 2. if the Court treats the motion as one for summary judgment, deny it, or continue it under Minn. R. Civ. P. 56.04 until the discovery identified in Part V is complete;
 3. if the Court finds any claim insufficiently pleaded, grant leave to amend rather than dismiss with prejudice;
 4. deny the motion to stay discovery or, if any stay is entered, limit it to depositions, allow Defendant's subpoenas and the production of the Panel's files to go forward, and extend every Scheduling Order deadline by the length of the stay; and
-5. dismiss Count IV without prejudice under Minn. R. Civ. P. 41.01(b).
+5. specify that any dismissal of Count IV is without prejudice and with leave to amend. Minn. R. Civ. P. 41.01(b), 41.02(c).
 
 Plaintiffs acknowledge that sanctions may be imposed under Minn. Stat. § 549.211.
 
@@ -322,13 +314,13 @@ All exhibits masked. Facts still needed from Plaintiffs: which windows leak, by 
 1. Defendant's motion for judgment on the pleadings is DENIED.
 2. Defendant's alternative motion for summary judgment is DENIED. [Alternative: CONTINUED under Minn. R. Civ. P. 56.04 pending the completion of discovery.]
 3. Defendant's motion to stay discovery is DENIED.
-4. Count IV DISMISSED WITHOUT PREJUDICE (Rule 41.01(b)).
+4. Defendant's motion GRANTED as to Count IV, which is DISMISSED WITHOUT PREJUDICE (Rule 41.02(c)).
 
 **Certificate of Service.** Begins on a fresh page after the signature block (Formatting Standard; the page break sits in an empty paragraph). Content per Minn. R. Civ. P. 5.04(b) and Minn. Stat. § 358.116: the documents served; service by email on Kevin J. Kennedy (kkennedy@kennedylf.com) and Mary J. Baskfield (mbaskfield@kennedylf.com), Kennedy Law Firm P.C., counsel for Defendant, and filing in person at Civil Filing (C-332); the date and time of transmission; the § 358.116 declaration; the date, county, and state of signing. One signer: the person who sends the email. **Email service after 5:00 p.m. counts as the next day (Minn. R. Civ. P. 6.01(e)): if sent on the 12/23 deadline, send before 5:00 p.m.** Target: 12/21.
 
 **Questions for the reviewing lawyer**
 - Q1: Conversion risk of § V.B and the conditional declaration.
-- Q2: Count IV: voluntary dismissal without prejudice under Rule 41.01(b); any concern that the Court rules on Defendant's motion instead (*Butts*)?
+- Q2: Count IV: Plaintiffs do not contest dismissal but ask that any dismissal be without prejudice (Rules 41.02(c), 41.01(b)); is this framing sound given that no separate motion was noticed (Gen. R. Prac. 115.03)?
 - Q3: Modification (Compl. ¶ 64) now argued in § II.C with *Blueberry Bowl* (nonprecedential order); keep it, and confirm the Westlaw pin *2?
 - Q4: *(withdrawn 12/13/2026; the concession was removed from § I.)*
 - Q5: Leave to amend: a general request, or the specific changes.

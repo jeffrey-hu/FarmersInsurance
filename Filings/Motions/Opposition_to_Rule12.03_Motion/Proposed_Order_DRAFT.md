@@ -1,7 +1,7 @@
 > **DRAFTER'S NOTES (delete before filing)**
 > - Paper 4 of the filing package. It's optional for a responding party, but it gives the Court a ready alternative to Defendant's two proposed orders.
 > - Item 2 leads with non-conversion (matching the brief's Record Before the Court), then offers denial or a Rule 56.04 continuance if the Court converts. Keep both.
-> - Item 4 dismisses Count IV without prejudice at Plaintiffs' request (Rule 41.01(b)); the order must say "without prejudice" (Rule 41.02(c)).
+> - Item 4 grants Defendant's motion as to Count IV only, without prejudice (reframed 12/21/2026; Plaintiffs do not contest dismissal). The order must say "without prejudice": a silent dismissal on Defendant's motion is an adjudication on the merits (Rule 41.02(c)).
 > - No signature line for Plaintiffs; the Court signs.
 
 ---
@@ -21,7 +21,7 @@ Based on the files, records, and proceedings, **IT IS ORDERED:**
 
 3. Defendant's motion to stay discovery is **DENIED**.
 
-4. On Plaintiffs' request under Minn. R. Civ. P. 41.01(b), Count IV of the Complaint is **DISMISSED WITHOUT PREJUDICE**.
+4. Defendant's motion is **GRANTED** as to Count IV, which is **DISMISSED WITHOUT PREJUDICE**.
 
 **BY THE COURT:**
 
