@@ -27,9 +27,9 @@
 
 ## INTRODUCTION
 
-Plaintiffs Yibiao Lu and Jie Hu oppose Defendant's motion for judgment on the pleadings or, alternatively, summary judgment, and to stay discovery. The motion lacks legal and factual support. It rests on a single premise: that the September 12, 2025 appraisal award (the "Award") resolved Plaintiffs' claim "in its entirety." (Def. Mem. 1, 5, 13.) Defendant never shows that.
+Plaintiffs Yibiao Lu and Jie Hu oppose Defendant's motion for judgment on the pleadings or, alternatively, summary judgment, and to stay discovery. The motion lacks legal and factual support. Its only premise is that the September 12, 2025 appraisal award (the "Award") resolved Plaintiffs' claim "in its entirety." (Def. Mem. 1, 5, 13.) The Award itself does not support that.
 
-This case is about hail damage from the July 13, 2024 storm. Defendant's own engineer documented dents, marks, and indentations across at least twenty-five windows and a sliding door, and dents on downspouts, deck flashing, and a door screen. (Compl. ¶¶ 17, 49.) Defendant denied the claim anyway. The motion should be denied for three reasons.
+This case is about significant hail damage from the July 13, 2024 storm; Plaintiffs' sworn proof of loss claimed $310,000. (Compl. ¶ 30.) Defendant's own engineer documented dents, marks, and indentations across at least twenty-five windows and a sliding door, and dents on downspouts, deck flashing, and a door screen. (Compl. ¶¶ 17, 49.) Defendant denied the claim anyway. The motion should be denied for three reasons.
 
 *First, the coverage disputes are for the Court to decide, not the appraisal panel.* An appraisal panel decides only the amount of loss, including its cause. The appraisal panel (the "Panel") was never asked to decide the downspouts, flashing, or door screen. And the only reason given for leaving out the dining-room window, a 2020 payment for one of its three sashes, is a coverage question the Panel could not decide. (Compl. ¶¶ 37, 49–50.)
 
