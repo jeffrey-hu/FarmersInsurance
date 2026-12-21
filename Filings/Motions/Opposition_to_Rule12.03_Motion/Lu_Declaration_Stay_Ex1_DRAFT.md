@@ -1,5 +1,5 @@
 > **DRAFTER'S NOTES (delete before filing)**
-> - Paper 2 of the filing package. The brief cites it as "Lu Decl. Ex. 1" (Facts G, Argument II.D, VI point 3).
+> - Paper 2 of the filing package. The brief cites it as "Lu Decl. Ex. 1" in Statement of Facts G and Argument VI point 3 (Version A also in V.B item 1, a Rule 56.04 section). It is not cited in any Rule 12.03 argument (Arguments I–IV); the Argument II.D cite was removed 12/21/2026.
 > - Exhibit 1 is `OfficialDiscoveyDocuments/MeetAndConfer/2026-11-30- FIE-Subpoena-Appraisal-Panel.pdf`. It contains no restricted identifiers (the subject line is "05490-Lu and Hu v. FIE"), so no masking is needed. Put an "EXHIBIT 1" cover page in front of it.
 > - Signed by Yibiao Lu only. Fill in the date at signing.
 > - Ex. 1 is offered only on the motion to stay. ¶ 4 says so, which keeps the pleadings motion clear of outside matter.
