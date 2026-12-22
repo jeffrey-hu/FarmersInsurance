@@ -105,7 +105,7 @@ Details and the full lists are in `CommunicationLogs/2026-09-27-RFAReplyLetterSe
 
 ## Not yet recorded here
 
-Correspondence sent before September 15, 2026 — the meet-and-confer letter, the September 12 expert-discovery stipulation letter, the September 14 Brau deposition request letter, and the Rule 26.01(a) initial disclosures — is **not** logged above. This log records service confirmed at the time it happened; add rows retroactively only where the date, time and manner can be confirmed from a sent message or a signed certificate.
+Correspondence sent before September 15, 2026 — the meet-and-confer letter, the September 12 expert-discovery stipulation letter, and the Rule 26.01(a) initial disclosures — is **not** logged above. (The Brau deposition-request letter drafted for September 14, 2026 was never sent; confirmed by Yibiao Lu 12/22/2026.) This log records service confirmed at the time it happened; add rows retroactively only where the date, time and manner can be confirmed from a sent message or a signed certificate.
 
 ---
 

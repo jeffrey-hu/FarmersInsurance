@@ -1,3 +1,5 @@
+> **NOT SENT (confirmed 12/22/2026).** This letter was drafted but never sent. Do not cite it as sent.
+
 Yibiao Lu and Jie Hu\
 17756 George Moran Dr.\
 Eden Prairie, MN 55347\

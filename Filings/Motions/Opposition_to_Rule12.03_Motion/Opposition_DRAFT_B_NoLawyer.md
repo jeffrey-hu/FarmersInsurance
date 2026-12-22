@@ -208,7 +208,7 @@ Defendant's summary-judgment argument rests on two propositions. A defendant is 
 
 #### B. Rule 56.04
 
-Plaintiffs cannot yet present by affidavit all facts essential to their opposition, for the reasons stated in the Rule 56.04 Declaration of Yibiao Lu. The discovery still needed includes (a) the appraisers' and umpire's files, which Defendant itself subpoenaed; (b) the depositions of the umpire, both appraisers, and Defendant's adjuster, including how the Panel inspected the windows and whether any member examined them from inside the home; and (c) Plaintiffs' expert disclosures, due March 15, 2027.
+Plaintiffs cannot yet present by affidavit all facts essential to their opposition, for the reasons stated in the Rule 56.04 Declaration of Yibiao Lu. The discovery still needed includes (a) the appraisers' and umpire's files, which Defendant itself subpoenaed; (b) the depositions of the umpire, both appraisers, Defendant's adjuster and engineer, and Defendant's designee under Minn. R. Civ. P. 30.02(f), including how the Panel inspected the windows and whether any member examined them from inside the home; and (c) Plaintiffs' expert disclosures, due March 15, 2027.
 
 That discovery bears on the grounds for vacatur (Argument II.D), the purpose for which appraiser testimony is proper: it "plays a role in discovering wrongdoing." *Rymer*, 170 F.4th at 1164.
 
