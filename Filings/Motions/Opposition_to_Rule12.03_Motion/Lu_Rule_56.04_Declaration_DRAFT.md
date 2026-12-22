@@ -18,7 +18,7 @@
 
 **The schedule**
 
-3. Defendant served its motion on December 9, 2026. It is set for hearing on January 6, 2027.
+3. Defendant served its memorandum and supporting affidavit on December 9, 2026. The motion is set for hearing on January 6, 2027.
 
 4. Under the Court's Scheduling Order, all discovery must be completed by March 15, 2027, and Plaintiffs' expert disclosures and reports are due March 15, 2027. (Sched. Order ¶¶ 2, 3(a).) No deposition has been taken in this case.
 
@@ -26,7 +26,7 @@
 
 5. Plaintiffs have pursued discovery from the start:
    - (a) On September 14, 2026, Plaintiffs sent Defendant's counsel a letter requesting the deposition of Defendant's adjuster, Nicholas Brau. [Fill in whether and how Defendant responded.]
-   - (b) On September 15, 2026, Plaintiffs served their First Set of Requests for Production, First Set of Interrogatories, and First Set of Requests for Admission.
+   - (b) On September 15, 2026, Plaintiffs served their First Set of Requests for Production; on September 20, 2026, they served their First Set of Interrogatories and First Set of Requests for Admission.
    - (c) Plaintiffs conferred with Defendant's counsel and narrowed their requests for admission. After a discovery conference on November 19, 2026, the Court ordered Defendant to answer fifteen of them. Defendant served supplemental answers on December 7, 2026.
    - (d) On November 25, 2026, Plaintiffs served their answers to Defendant's First Set of Interrogatories.
 
