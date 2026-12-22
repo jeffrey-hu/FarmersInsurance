@@ -243,7 +243,7 @@ Plaintiffs acknowledge that sanctions may be imposed under Minn. Stat. § 549.21
 
 | | |
 |---|---|
-| Dated: December __, 2026<br><br>______________________________<br>Yibiao Lu, Plaintiff *pro se*<br>17756 George Moran Dr.<br>Eden Prairie, MN 55347<br>763-843-2859 · bill_y_lu@yahoo.com | <br><br>______________________________<br>Jie Hu, Plaintiff *pro se*<br>17756 George Moran Dr.<br>Eden Prairie, MN 55347<br>763-843-2860 · jie_h_hu@yahoo.com |
+| Dated: December 23, 2026<br><br>______________________________<br>Yibiao Lu, Plaintiff *pro se*<br>17756 George Moran Dr.<br>Eden Prairie, MN 55347<br>763-843-2859 · bill_y_lu@yahoo.com | <br><br>______________________________<br>Jie Hu, Plaintiff *pro se*<br>17756 George Moran Dr.<br>Eden Prairie, MN 55347<br>763-843-2860 · jie_h_hu@yahoo.com |
 
 ---
 
