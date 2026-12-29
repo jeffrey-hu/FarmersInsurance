@@ -19,6 +19,11 @@
 | 5 | **Plaintiffs' Responses to Defendant's First Set of Requests for Admission** | **November 25, 2026** | **4:38 p.m.** | Same email, PDF attachment | Yibiao Lu | — (due 11/25/2026) | Row 7 |
 | 6 | **Plaintiffs' Responses to Defendant's First Set of Requests for Production of Documents**, with the production **LUHU 000001–001661** (262 PDFs, incl. native audio LUHU 000907.m4a) | **November 25, 2026** | **4:38 p.m.** | Same email; responses as PDF attachment; production by Google Drive link ("anyone with the link," Viewer, download allowed), stated available **through December 25, 2026** | Yibiao Lu | — (due 11/25/2026) | Row 7; Drive folder must stay unchanged |
 | 7 | **Certificate of Service via Electronic Mail** (one certificate for rows 4–6) | **November 25, 2026** | **4:38 p.m.** | Same email, PDF attachment | Yibiao Lu | — | Itself; sent message |
+| 8 | **Plaintiffs' Memorandum of Law in Opposition to Defendant's Motion for Judgment on the Pleadings, or in the Alternative for Summary Judgment, and to Stay Discovery** (23 pages) | **December 23, 2026** | **4:31 p.m.** | Email, PDF attachment, to kkennedy@ and mbaskfield@; also filed in person at Civil Filing, Room C-332, earlier that afternoon | Yibiao Lu, from bill_y_lu@yahoo.com | — (opposition due 12/23/2026; hearing 1/6/2027, 11:00 a.m.) | Certificate of Service (row 12); sent message |
+| 9 | **Declaration of Yibiao Lu in Opposition to Defendant's Motion to Stay Discovery**, with Exhibit 1 (Defendant's 11/30/2026 subpoena-notice email) | **December 23, 2026** | **4:31 p.m.** | Same email; also filed 12/23 | Yibiao Lu | — | Row 12 |
+| 10 | **Declaration of Yibiao Lu Under Minn. R. Civ. P. 56.04** | **December 23, 2026** | **4:31 p.m.** | Same email; also filed 12/23 | Yibiao Lu | — | Row 12 |
+| 11 | **Proposed Order on Defendant's Motion for Judgment on the Pleadings, or in the Alternative for Summary Judgment, and to Stay Discovery** (unsigned) | **December 23, 2026** | **4:31 p.m.** | Same email; also filed 12/23 | Yibiao Lu | — | Row 12 |
+| 12 | **Certificate of Service** (one certificate for rows 8–11) | **December 23, 2026** | **4:31 p.m.** | Same email; also filed 12/23 | Yibiao Lu | — | Sent message |
 
 ### Rows 4–7 — detail (served November 25, 2026, 4:38 p.m.)
 
