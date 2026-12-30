@@ -250,6 +250,42 @@ Say sentence 3 **once**. If the Judge keeps going, answer her questions without 
 
 *Don't:* refuse to answer or say "that's irrelevant"; add facts beyond the question (each one is more outside material); guess ("I'd need to confirm that; I can provide it by declaration").
 
+**If Defendant relies on *Oliver* (Def. Mem. 11: the Arbitration Act's modification grounds don't apply; the standard is "common law principles").**
+> "*Oliver* held only that the Arbitration Act doesn't apply to appraisals, and we don't rely on that Act. *Oliver* itself left the Court's authority in place: it sent the case back for the district court to decide interest on the award. And it reaffirmed that appraisers 'may not construe the policy or decide whether the insurer should pay.'" *(Brief II.C, p. 15; Oliver, 939 N.W.2d at 752–54.)*
+
+- Then cite *Blueberry Bowl* for the express statement: *Oliver* "did not eliminate a district court's authority to modify an appraisal award" (Brief II.C, p. 15).
+- **Say "left in place," not "confirmed."** *Oliver* never says courts may modify or clarify an award; the authority point comes from its remand. Overstating it invites "*Oliver* says nothing of the kind."
+- Defendant paraphrases, not quotes, *Oliver*: its § 572B.24 point and "common law principles" are Defendant's words, not the court's. *Oliver* also contrasts the "extremely narrow" review of arbitration awards with appraisal panels' "more limited" authority. Checked 12/29/2026 against the Westlaw copy.
+
+**If Defendant stresses that the standard is "common law principles" (Def. Mem. 11).** Don't dispute it. After *Oliver*, the standard comes from Minnesota case law, not the Arbitration Act (*Rymer*, 8th Cir. 2026, n.2). "Common law principles" is Defendant's label, not a court's, but it's a fair description. That case law includes our Count III remedies:
+> "We agree the standard now comes from Minnesota case law, not the Arbitration Act. That case law allows clarification of an ambiguous award (*Rymer*), modification (*Blueberry Bowl*), and vacatur for misfeasance (*Mork*). Those are the remedies in Count III."
+
+- *Rymer* grounds clarification in Minnesota decisions on remanding for findings and clarifying an ambiguous judgment, while noting the Minnesota Supreme Court hasn't formally recognized the practice. *Rymer* also applies *Mork*: an award isn't vacated unless it "clearly appears" to result from fraud or similar grounds, and mere inadequacy isn't enough. (Consistent with our position: we don't attack the amount.)
+
+**Caution: limits on Panel testimony (*Rymer*, citing *Levine*).** Appraiser testimony can help uncover wrongdoing, but not explain or alter the award, and its use is all-or-nothing (for vacatur or not at all). Our brief frames the Panel depositions as going to the vacatur grounds (V.B), which fits. If the Judge asks whether the depositions are to find out what the Panel decided:
+> "What the Panel decided comes from its files and, if needed, clarification by the Panel. The depositions go to the vacatur grounds."
+
+Never say the Panel members will "explain" the Award.
+
+**If Defendant says Plaintiffs "failed to even allege fraud, misfeasance, malfeasance or wrongdoing by the appraisal panel members" (Def. Mem. 14).** One of the easiest points to win: the Complaint says it in Defendant's own words.
+
+*The Complaint:* ¶ 66 asks the Court to vacate the Award under *Mork* "on the ground of misfeasance or wrongdoing in the conduct of the appraisal," and lists: "the umpire produced no report, estimate, or methodology"; "the award on its face fails the statute's itemization command"; "Plaintiffs' appraiser was selected by a contractor rather than by Plaintiffs"; and "Plaintiffs requested to communicate with the appraisal panel before the appraisal but were never afforded any opportunity to do so."
+
+*What to say (about 30 seconds):*
+> "Respectfully, the Complaint does allege it. Paragraph 66 pleads 'misfeasance or wrongdoing in the conduct of the appraisal,' in those words, and lists the facts. Our brief, pages 15 and 16, organizes them into three grounds: the Panel exceeded its authority by leaving out a window on a coverage ground; misfeasance, because it didn't itemize or describe the damage as the statute and the Policy require; and no opportunity to be heard. Proof comes from discovery, because the Panel's files aren't in our hands."
+
+*Follow-ups:*
+- *"Mork requires 'clear allegations and proof.'"* "The allegations are clear and specific. Proof is what discovery is for: the umpire produced no report, and Defendant told us to ask our appraiser why windows were left out (¶¶ 34, 39)." *(Brief II.D, p. 16.)*
+- *"These are just complaints about the result."* "No. We don't challenge the amount. We challenge how the Panel did its task: no itemization, no description of the damage, a window left out on a coverage ground." (*Rymer*: mere inadequacy isn't enough, and that isn't what we allege.)
+- *"Your own appraiser signed it."* "Each appraiser must be independent (Def. Ex. A at FIE 0031). Misfeasance in the Award's form doesn't depend on who signed it."
+- *"Vacatur is drastic."* "It's our last resort. We first ask for a declaration of what the Award didn't decide, then clarification. And even if the vacatur allegations fell short, Counts I and II and the rest of Count III would remain." *(Brief II.D, last sentence.)*
+
+*Cautions:*
+- **Don't say "fraud."** We don't allege it. Say "misfeasance": improper performance of the task, not dishonesty.
+- **Don't accuse any Panel member personally.** No names, no motives; talk about what the Award does and doesn't contain.
+- **Don't rely on ¶ 66's "selected by a contractor" item.** The signed Demand says "We have selected John Foster" (Plan § 6). Cite ¶ 66 for its first line and the other items; let the brief's three grounds carry it.
+- **If the Judge asks, answer first:** "Respectfully, it does: paragraph 66." Then the three grounds. Don't open with "Defendant is wrong."
+
 **If Defendant raises the Award form's clause that deliberations are "confidential and exempt from depositions":** it's a clause on Defendant's form, not a rule of law; *Rymer* allows appraiser testimony to discover wrongdoing; and Defendant itself subpoenaed the Panel's files.
 
 ---
