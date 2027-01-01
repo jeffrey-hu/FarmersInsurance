@@ -37,7 +37,7 @@
 
 ---
 
-## 2. What we ask, and what we concede
+## 2. What we ask, and where we agree
 
 **Ask:**
 1. Deny the motion for judgment on the pleadings as to Counts I–III, deciding it under Rule 12.03 (exclude Def. Exs. E, G–L and counsel's ¶¶ 8–10).
@@ -47,7 +47,7 @@
 5. *If the Court finds any pleading deficiency:* dismissal without prejudice and 30 days to move to amend under Rule 15.01 (answers Reply 15–16). Script: "We ask that any dismissal be without prejudice and that the Court allow Plaintiffs 30 days to move to amend under Rule 15.01, which is freely granted."
 6. *If the Court grants any part based on the Award:* the order should say the Award fixes the amount for the two awarded windows (F1.7 / B1.2) only.
 
-**Concede (say it early; it disarms "they just don't like the result"):**
+**Agree (say it early; it disarms "they just don't like the result"):**
 - The Award binds both parties **as to what it decided**, including hail as the cause for the two awarded windows.
 - We are not challenging the amount.
 
@@ -65,8 +65,8 @@
 The Judge will have read the papers. Speak in short sentences; cite the Complaint by paragraph; stop when done.
 
 1. **What we're asking** (20 sec). Asks 1–4 in § 2 (5–6 only if needed).
-2. **What we concede** (20 sec). The Award binds both parties as to what it decided; we're not challenging the amount.
-   - **Theme line (say it here; repeat whenever Defendant says appraisal resolved everything):** "We accept the Award for what it decided. The question is what it decided, and Defendant's own reply concedes it didn't decide everything." Then the three concessions, one sentence: Defendant's reply agrees the Demand was limited to three items (Reply 6), accepts that the Panel can be asked to clarify (Reply 13), and, as a fallback, asks only to limit the case to the unsubmitted items (Reply 17).
+2. **Where we agree** (20 sec). The Award binds both parties as to what it decided; we're not challenging the amount.
+   - **Theme line (say it here; repeat whenever Defendant says appraisal resolved everything):** "We accept the Award for what it decided. The question is what it decided, and Defendant's own reply concedes it didn't decide everything." Then the three concessions, one sentence: Defendant's reply agrees the Demand was limited to three items (Reply 6), agrees the Court can ask the Panel to clarify if it finds that's needed (Reply 11, 13), and, as a fallback, asks only to limit the case to the unsubmitted items (Reply 17).
 3. **What the Award didn't decide** (2 min; most of it on the windows; see § 4A).
    - *Unsubmitted items (20 sec, as proof the Award didn't resolve everything):* the downspouts, flashing, and sliding-door screen were never submitted. The Demand listed three items, and Defendant's reply agrees (Reply 6; Compl. ¶¶ 30, 49(b); Def. Ex. D). Nothing in the statute or the Policy requires every item to be submitted, and the Policy says coverage "may not be determined" in appraisal (Def. Ex. A at FIE 0031). See § 5.
    - *The windows (about 90 sec): "Which windows did the Award decide?"*
@@ -76,13 +76,50 @@ The Judge will have read the papers. Speak in short sentences; cite the Complain
      - The Complaint alleges one window, the garage's rear two-sash window behind the shed, was never inspected by anyone and appears nowhere in the appraisal record (¶ 38). A window no one looked at can't have been decided "by omission."
      - Defendant's reply says the Panel "inspected all windows" and found "zero damage to the siding" (Reply 13); neither is in the Award, which marks the siding "Hail" at $0 (Def. Ex. F; ¶ 50).
      - The Award contains no itemization and no description of the damage, which the Policy requires: "a description of the damage and extent of damage for each item of property" (Def. Ex. A at FIE 0031; ¶¶ 60–61).
-     - Close: "Defendant has to add facts to the Award to make it cover every window. You don't need to decide today who's right about the other windows, only that the Award doesn't answer it on its face. That's enough to deny the motion, and both sides agree clarification is available."
-4. **Causation is disputed** (1 min). Defendant's engineer says the other dents are old and the most recent hail was in 2020. The Award itself found hail on July 13, 2024 ("Loss Date: 7/13/2024"; "Loss Cause: Hail"). Defendant's 2020 inspection found dents on only two window units; downspouts replaced after 2021 are dented. On this motion the Complaint controls (¶¶ 20, 22(c), 23, 32; Def. Ex. F).
+     - Close: "Defendant has to add facts to the Award to make it cover every window. You don't need to decide today who's right about the other windows, only that the Award doesn't answer it on its face. That's enough to deny the motion. And Defendant agrees the Court can ask the Panel to clarify."
+4. **Causation is disputed** (1 min). Defendant's 2020 inspection found dents on only two window units (¶ 23(b)). In 2024, Defendant's engineer found dents on many windows (¶ 17) but attributed them to blunt objects or installation, not recent hail (Def. Ex. C). The Award says the opposite: "Loss Date: 7/13/2024," "Loss Cause: Hail" (Def. Ex. F; ¶ 32). And downspouts replaced after 2021 are dented (¶ 22(c)).
+   - *Say:* "In 2020, two windows were dented. In 2024, Defendant's engineer found dents on many windows and blamed blunt objects. The Award found hail on July 13, 2024. On this motion the Complaint controls."
+   - *Don't:* say "false," or cite ¶ 23(c) or ¶ 20(b)–(c).
 5. **Count III** (1 min). Clarification by the Panel survives *Oliver* (*Rymer*; *Blueberry Bowl*). Vacatur is a last resort, and its grounds are pleaded: exceeded authority, misfeasance in failing to itemize, and no opportunity to be heard (¶¶ 31, 37, 60–62, 66).
 6. **Summary judgment: not on this record** (30 sec). Defendant's reply now agrees the motion need not be converted, and asks that if it were, both sides get a further hearing with "reasonable opportunity to present all pertinent material" (Reply 16). Hold it to that: decide on the pleadings and exclude Exs. E and G–L. (Ex. M is the email ¶ 39 describes; don't object to it: § 6.4a.) If the Court converts anyway, it can't be decided today: material facts are disputed (Questions Q4); Defendant's key fact, that the Panel "inspected all windows," has no affidavit or source (Reply 13; D24); Defendant offers no testimony from any Panel member; discovery closes March 15; Rule 56.04.
    - *Say:* "Defendant now agrees the motion shouldn't be converted, and that if it were, both sides would need a further hearing to present their material (Reply 16). So we ask the Court to decide it on the pleadings and set aside Exhibits E and G through L. If the Court converts, the disputed facts and Rule 56.04 call for denial or a continuance."
 7. **Stay** (30 sec). No good-cause showing under Rule 26.03. Plaintiffs withdrew 82 of 141 requests for admission and asked to compel only 15, which the Court ordered. Defendant is pursuing its own discovery and subpoenaed the Panel's files. **Then, on Defendant's reply:** "Defendant now says it isn't seeking a protective order under Rule 26.03. But a stay of discovery is a protective order; Rule 26.03 lists 'that the discovery not be had.' Rules 1 and 26.02(b) describe proportionality, not a power to stop discovery. And the Award addressed two windows, not $310,000." (Don't raise the conferral-certification point unless the current Rule 26.03 text has been checked.) **Then one sentence on Reply n.6** ("ordered" vs. "agreed"): "The Court ruled on the record on November 19 and said no written order would issue because the conference was recorded; our papers used 'ordered' in that sense." Full script: § 7, "If Defendant says the Court never ordered the 15 RFAs."
 8. **Close** (10 sec). Repeat the ask.
+
+**Full opening (read-aloud version).** About 800 words, about 6 minutes. Follows items 1–8.
+
+> Good morning, Your Honor. Yibiao Lu, for Plaintiffs, with my wife, Jie Hu.
+>
+> **[1. What we ask]** We ask the Court to deny the motion on Counts I through III, decided on the pleadings without Exhibits E and G through L; if it's treated as summary judgment, to deny or continue it under Rule 56.04; to deny the stay; and to dismiss Count IV without prejudice.
+>
+> **[2. Where we agree]** We accept the Award for what it decided. It binds both parties, including hail as the cause for the two windows it awarded, and we don't challenge the amount. The question is what the Award decided. Defendant's own reply concedes it didn't decide everything. It agrees our Demand was limited to three items. It agrees the Court can ask the Panel to clarify if it finds that's needed. And its fallback asks only to limit the case to the items never submitted.
+>
+> **[3. What the Award didn't decide]** First, the downspouts, the deck flashing and the sliding-door screen were never submitted. The Demand listed three items: windows and two siding items. Nothing in the Policy requires every item to be submitted. It says either party "may" demand appraisal, and that whether a loss is covered "may not be determined" in appraisal.
+>
+> Now the windows, which are the heart of this case. The question is: which windows did the Award decide? Defendant's own engineer photographed dents on at least twenty-five windows. The Award names two, by codes it never defines, with one figure and no report. It says nothing about the rest. Defendant itself described those two windows three different ways.
+>
+> The dining-room window was found damaged and left out because the damage was "from the prior claim." The Complaint alleges the 2020 payment covered one of its three sashes. Whether paying for one sash bars the other two is coverage and offset, which is for the Court.
+>
+> The Complaint also alleges that one window, at the back of the garage behind the shed, was never inspected by anyone.
+>
+> Defendant's reply says the Panel "inspected all windows" and found "zero damage to the siding." Neither is in the Award. The Award marks the siding "Hail" at zero dollars. And the Policy required the appraisers to describe the damage for each item. The Award doesn't.
+>
+> Defendant has to add facts to the Award to make it cover every window. The Court doesn't need to decide today who's right about the other windows, only that the Award doesn't answer it on its face. That's enough to deny the motion. And Defendant agrees the Court can ask the Panel to clarify.
+>
+> **[4. Causation]** Causation is disputed too. In 2020, Defendant's inspection found dents on only two window units. In 2024, Defendant's engineer found dents on many windows and blamed blunt objects or installation. The Award found hail on July 13, 2024. And downspouts replaced after 2021 are dented. On this motion, the Complaint controls.
+>
+> **[5. Count III]** Count III asks, in order, for three things. First, a declaration of what the Award didn't decide. If needed, modification, or clarification by the Panel. And vacatur only as a last resort. After *Oliver*, Minnesota case law still allows clarification, as *Rymer* holds, and modification, as *Blueberry Bowl* holds. The vacatur grounds are pleaded in paragraph 66. The Panel left out a window on a coverage ground. It didn't describe the damage as the Policy requires. And we asked to communicate with the Panel and never got the chance.
+>
+> **[6. Summary judgment]** Defendant's reply agrees the motion should not be converted to summary judgment, and says that if it were, both sides would need a further hearing. We agree. If the Court does convert, it can't be decided today: the key facts are disputed, Defendant offers no testimony from any Panel member, and discovery runs until March 15. Rule 56.04 calls for denial or a continuance.
+>
+> **[7. The stay]** Defendant hasn't shown good cause for a stay. Its reply now says it isn't seeking a protective order under Rule 26.03, but a stay of discovery is a protective order. We withdrew 82 of our 141 requests for admission before Defendant answered, and asked the Court to compel only 15. At the November 19 conference, the Court ruled on the record and said no written order would issue because the conference was recorded; our papers used "ordered" in that sense. Defendant is pursuing its own discovery and has subpoenaed the Panel's files. And the Award addressed two windows, not $310,000. Defendant shouldn't be able to seek summary judgment while stopping the discovery needed to answer it.
+>
+> **[8. Close]** So we ask the Court to deny the motion on Counts I through III, deny the stay, and dismiss Count IV without prejudice. Thank you, Your Honor.
+
+*Delivery notes:*
+- Read slowly; pause between sections. If the Judge interrupts, answer her question and skip ahead, not back.
+- Don't read paragraph numbers aloud except ¶ 66; have the others ready if asked.
+- If time is short, cut section 5 to one sentence ("Count III remedies are pleaded; vacatur is a last resort") and section 6 to its first two sentences.
 
 ---
 
@@ -94,7 +131,7 @@ These five matter most. Answer each in one or two sentences, inside the Complain
    The Award doesn't say that. It names two windows by undefined codes and says nothing about whether the Panel evaluated the rest or why it left them out; even Defendant described the awarded windows three different ways. On this motion the Court can't infer it against us, and if the Award is unclear the remedy is clarification by the Panel, not dismissal. *(Brief I.C, II.B; Compl. ¶¶ 33, 36; *Rymer*; *Herll*.)*
 
 2. **"Why can't I rely on Defendant's engineer that the other dents are old?"** *(Q8)*
-   His report is before the Court because the Complaint refers to it, but that doesn't make his conclusions true; the Complaint disputes them with pleaded facts. Defendant's own 2020 inspection found dents on only two window units; downspouts replaced after September 2021 are dented; and the Award itself found hail on July 13, 2024 ("Loss Date: 7/13/2024"; "Loss Cause: Hail"), the opposite of his statement that the most recent hail was in 2020. *(Brief I.C; Legal Standard A; Compl. ¶¶ 20, 22(c), 23, 32, 48–49; Def. Ex. F.)*
+   His report is before the Court because the Complaint refers to it, but that doesn't make his conclusions true; the Complaint disputes them with pleaded facts. Defendant's own 2020 inspection found dents on only two window units; downspouts replaced after September 2021 are dented; and the Award itself found hail on July 13, 2024 ("Loss Date: 7/13/2024"; "Loss Cause: Hail"), the opposite of his statement that the most recent hail was in 2020. *(Brief I.C; Legal Standard A; Compl. ¶¶ 20(a), 22(c), 23(b), 32, 48–49; Def. Ex. F.)*
 
 3. **"Where is the fraud or misfeasance *Mork* requires?"** *(Q17)*
    Three grounds are pleaded with specific facts: (1) the Panel exceeded its authority by leaving out the dining-room window on a prior-payment ground, a coverage question; (2) misfeasance: the Policy required the Panel to state value and loss for each item and describe the damage (FIE 0031), and it did neither; (3) no opportunity to be heard: Plaintiffs asked to communicate with the Panel and were never given the chance. Proof follows discovery, because the Panel's files aren't in our hands. *(Brief II.D; Compl. ¶¶ 31, 33–34, 37, 60–62, 66.)*
@@ -105,7 +142,7 @@ These five matter most. Answer each in one or two sentences, inside the Complain
 5. **"Shouldn't you demand a new appraisal for the downspouts and flashing instead of suing?"** *(Q9 follow-up; D15; **full analysis in § 5**)*
    "Nothing in the statute or the Policy requires every item to be submitted, and the Policy itself says coverage 'may not be determined' in appraisal (Def. Ex. A at FIE 0031). The Award can't bar items it never decided. If an amount is needed later, either party can still demand appraisal of those items, but that's no reason to dismiss." **Do not concede** that a second appraisal is required, and don't commit to one.
 
-**Ground rules for all five:** stay inside the Complaint and Exs. A, C, D, F (no Answer, discovery or Bates pages beyond those exhibits); concede that the Award binds both parties as to what it decided (§ 2; Compl. ¶ 63); never call the amount wrong; don't argue the merits of Count IV.
+**Ground rules for all five:** stay inside the Complaint and Exs. A, C, D, F (no Answer, discovery or Bates pages beyond those exhibits); acknowledge that the Award binds both parties as to what it decided (§ 2; Compl. ¶ 63); never call the amount wrong; don't argue the merits of Count IV.
 
 ---
 
@@ -133,7 +170,7 @@ Four facts from the Complaint (opening item 3):
 | **Vacatur, then new appraisal** | Fallback if the Panel's files show it didn't do its job. | Hardest standard (*Mork*: must "clearly appear"). Last resort. |
 
 **If Defendant says the Award decided the other windows "by omission" (Reply 8–9):**
-> "'By omission' is Defendant's word, not the Award's. Silence isn't a finding, and the Policy requires a description of the damage for each item. If the Award is unclear about what it decided, the remedy both sides accept is clarification."
+> "'By omission' is Defendant's word, not the Award's. Silence isn't a finding, and the Policy requires a description of the damage for each item. If the Award is unclear about what it decided, Defendant itself agrees the Court can ask the Panel to clarify (Reply 11, 13)."
 
 **If Defendant says the dining-room window was properly excluded as preexisting damage under *Quade*, and Plaintiffs "admittedly never replaced" it (Reply 7, 14):**
 
@@ -143,7 +180,7 @@ Four facts from the Complaint (opening item 3):
 - *Cautions:* cite Def. Ex. F for the signatures, not ¶ 31 (¶ 31 also contains "did not select"); say "the Complaint alleges" for the one-sash point (¶ 37 is on information and belief); rest on the Policy, not § 65A.01 (¶ 62 cites § 65A.01, which Defendant disputes).
 
 ### 4A.3 Clarification: two options (Bill to decide before 1/6)
-Defendant offers clarification (Reply 13), so the Judge may simply order it. It cuts both ways: "we inspected every window and found no hail on the others" ends most of the window claim; "prior claim," "cosmetic," or "didn't inspect" turns those windows into coverage questions for the Court.
+Defendant argues we've shown no grounds for clarification, but agrees the Court can request it if the Court finds it's needed (Reply 11, 13), so the Judge may simply order it. It cuts both ways: "we inspected every window and found no hail on the others" ends most of the window claim; "prior claim," "cosmetic," or "didn't inspect" turns those windows into coverage questions for the Court.
 
 **Option A: Agree, with specific questions.** If the Judge raises clarification:
 > "We agree, Your Honor, and ask that the Panel be directed to answer specific questions, so the Award states what the Policy requires."
@@ -161,7 +198,7 @@ Defendant offers clarification (Reply 13), so the Judge may simply order it. It 
 - *Pros:* we know what the Panel did before it answers; questions can be sharpened; ties to the Rule 56.04 and stay arguments.
 - *Cons:* can look like avoiding clarification; delay; the Judge may order it now anyway (then fall back to Option A's questions).
 
-*Either way:* never argue against clarification itself; Defendant has offered it and the Court may find it the simplest remedy.
+*Either way:* never argue against clarification itself; Defendant agrees the Court can request it, and the Court may find it the simplest remedy.
 
 ### 4A.4 After the hearing (where the windows are won)
 - Get copies of the returns on Defendant's subpoenas to the Panel: the best evidence of which windows the Panel looked at.
@@ -343,7 +380,7 @@ Say sentence 3 **once**. If the Judge keeps going, answer her questions without 
 > "*Oliver* held only that the Arbitration Act doesn't apply to appraisals, and we don't rely on that Act. *Oliver* itself left the Court's authority in place: it sent the case back for the district court to decide interest on the award. And it reaffirmed that appraisers 'may not construe the policy or decide whether the insurer should pay.'" *(Brief II.C, p. 15; Oliver, 939 N.W.2d at 752–54.)*
 
 - Then cite *Blueberry Bowl* for the express statement: *Oliver* "did not eliminate a district court's authority to modify an appraisal award" (Brief II.C, p. 15).
-- **If Defendant says *Blueberry Bowl* is unpublished and *Rymer* is distinguishable (Reply 11–13):** "*Blueberry Bowl* is nonprecedential, and we cite it as persuasive, which the appellate rules allow (Minn. R. Civ. App. P. 136.01, subd. 1(c)). *Rymer* applies Minnesota law, and Defendant itself now acknowledges clarification is available (Reply 13)." Don't argue *Rymer*'s facts; the point is that Defendant conceded the remedy.
+- **If Defendant says *Blueberry Bowl* is unpublished and *Rymer* is distinguishable (Reply 11–13):** "*Blueberry Bowl* is nonprecedential, and we cite it as persuasive, which the appellate rules allow (Minn. R. Civ. App. P. 136.01, subd. 1(c)). *Rymer* applies Minnesota law, and Defendant itself now agrees the Court can ask the Panel to clarify if it finds that's needed (Reply 11, 13)." Don't argue *Rymer*'s facts; the point is that Defendant conceded the remedy.
 - **Say "left in place," not "confirmed."** *Oliver* never says courts may modify or clarify an award; the authority point comes from its remand. Overstating it invites "*Oliver* says nothing of the kind."
 - Defendant paraphrases, not quotes, *Oliver*: its § 572B.24 point and "common law principles" are Defendant's words, not the court's. *Oliver* also contrasts the "extremely narrow" review of arbitration awards with appraisal panels' "more limited" authority. Checked 12/29/2026 against the Westlaw copy.
 
@@ -403,13 +440,13 @@ Never say the Panel members will "explain" the Award.
 - Support: Compl. ¶¶ 13–27, 53 (taken as true on Rule 12.03); Def. Ex. F ("Loss Date: 7/13/2024"; "Loss Cause: Hail"); Reply 1–4 (Defendant's own water-damage, no-opening and wear-and-tear narrative).
 
 *"The appraiser Plaintiffs themselves selected … issued a binding award, and Plaintiffs refuse to accept it":*
-> "We don't refuse to accept it. We've told the Court the Award binds both parties as to what it decided, and we don't challenge the amount for the two windows it awarded. What we contest is Defendant's reading that it silently decided items it never mentions. Asking the Court to say what the Award decided, or to have the Panel clarify it, is a remedy Minnesota law provides and Defendant itself acknowledges. It isn't refusing the Award."
+> "We don't refuse to accept it. We've told the Court the Award binds both parties as to what it decided, and we don't challenge the amount for the two windows it awarded. What we contest is Defendant's reading that it silently decided items it never mentions. Asking the Court to say what the Award decided, or to have the Panel clarify it, is a remedy Minnesota law provides, and Defendant agrees the Court can ask the Panel to clarify (Reply 11, 13). It isn't refusing the Award."
 
 - On "selected," use the § 6.2 core answer (independent appraiser; a signature fixes the amount only for what was submitted). Don't dispute "selected": the Demand says "We have selected John Foster."
 
 *Cautions:*
 - **Never say the engineer report shows the Award is wrong about the two awarded windows.** That attacks the amount, which we've said we don't do.
-- **Stay calm on "refused to accept."** It's meant to make Plaintiffs look unreasonable; the answer is to concede what the Award decided, without heat.
+- **Stay calm on "refused to accept."** It's meant to make Plaintiffs look unreasonable; the answer is to acknowledge what the Award decided, without heat.
 
 **If Defendant calls the downspouts, flashing and screen a "red herring" (Reply 4–5: Plaintiffs' "allegation that their August 13, 2024 hail claim included" them is "without support"; "at no point" did Plaintiffs allege the storm damaged them).** Same premise as D19–D20, plus a claim we never made: our brief says only that these items weren't submitted and that Defendant's engineer photographed dents on each (Brief 9; ¶ 49(b)). "Without support" fails on Rule 12.03: ¶ 22(a) pleads they were "reported as damaged." Defendant's own fallback asks to limit the case to them (Reply 17).
 
@@ -444,7 +481,7 @@ Never say the Panel members will "explain" the Award.
 *Applied:*
 - **Downspouts, flashing, screen:** never submitted; never decided.
 - **Dining-room window:** "from the prior claim" is prior payment and offset, which is coverage, not a "mere incident" of amount.
-- **Other windows (the hard one):** "Windows" *was* submitted, and causation is an incident of amount. Don't argue the Panel lacked power over them. Argue the Award doesn't say what it decided about them; silence isn't a finding; the remedy is clarification, which Defendant accepts (Reply 13).
+- **Other windows (the hard one):** "Windows" *was* submitted, and causation is an incident of amount. Don't argue the Panel lacked power over them. Argue the Award doesn't say what it decided about them; silence isn't a finding; the remedy is clarification, which Defendant agrees the Court can request (Reply 11, 13).
 
 *Citation note (don't raise unless Defendant leans on these cases):* *Glidden*, cited as "76 L.Ed. 214 (Dist. Minn. 1931)," is the U.S. Supreme Court, 284 U.S. 151 (1931), upholding the Minnesota standard-policy appraisal clause as constitutional. *Itasca* is cited once as "220 N.W.2d 425"; correct is 220 N.W. 425 (Minn. 1928).
 
@@ -532,7 +569,7 @@ Answer briefly; don't apologize at length.
 
 **Don't:**
 - Argue the merits of the Consumer Fraud Act claim, *Ly v. Nystrom*, or the public-benefit requirement.
-- Concede that the ¶ 69 allegations are false. We concede only that they don't yet state a Consumer Fraud Act claim.
+- Concede that the ¶ 69 allegations are false. We acknowledge only that they don't yet state a Consumer Fraud Act claim.
 - Mention the 2024–2026 renewals, or § 604.18 (insurer bad faith), which isn't pleaded.
 
 ---
