@@ -3,7 +3,7 @@
 **Case:** Lu & Hu v. Fire Insurance Exchange, 27-CV-26-11606 (Hennepin County, Judge Jamie L. Anderson)
 **Hearing:** Wednesday, January 6, 2027, 11:00 a.m. Defendant's motion for judgment on the pleadings (Rule 12.03), or in the alternative summary judgment, and to stay discovery.
 **Written:** 12/27/2026, after filing. Replaces `Jan6Hearing_Prep_Plan_ARCHIVE_pre-filing.md`. Internal work product, not legal advice.
-**Detailed reference:** `Hearing_Questions_2026-12-23.md` (32 bench questions, 15 Defendant arguments, with answers and cites).
+**Detailed reference:** `Hearing_Questions_2026-12-23.md` (bench questions Q1–Q33; Defendant's arguments D1–D32; with answers and cites).
 
 ---
 
@@ -20,7 +20,7 @@
 
 | Date | What | Action |
 |---|---|---|
-| By Wed 12/30 | Defendant's reply (limited to new matters, Gen. R. Prac. 115.03(c)); courtroom posted | Read it the same day. Add any new argument to the questions file with a one-sentence answer. Note anything new that's outside the pleadings (objection: improper in reply; ask to strike or for time). |
+| ~~By Wed 12/30~~ | Defendant's reply | **Done:** received 12/30; reviewed in Questions D17–D32 and `FIE_Reply_Analysis_2026-12-30.md`. |
 | 12/30–1/2 | Confirm courtroom number and whether in person or remote | Check MCRO / the court's hearing calendar. |
 | Mon 1/4 – Tue 1/5 | Rehearse | Opening aloud at least twice; the five key questions (§ 4) aloud once each. |
 | **Wed 1/6, 11:00** | Hearing | Arrive 30 minutes early. Both attend; one speaks, one tracks documents. |
@@ -64,7 +64,7 @@
 
 The Judge will have read the papers. Speak in short sentences; cite the Complaint by paragraph; stop when done.
 
-1. **What we're asking** (20 sec). The four asks in § 2.
+1. **What we're asking** (20 sec). Asks 1–4 in § 2 (5–6 only if needed).
 2. **What we concede** (20 sec). The Award binds both parties as to what it decided; we're not challenging the amount.
    - **Theme line (say it here; repeat whenever Defendant says appraisal resolved everything):** "We accept the Award for what it decided. The question is what it decided, and Defendant's own reply concedes it didn't decide everything." Then the three concessions, one sentence: Defendant's reply agrees the Demand was limited to three items (Reply 6), accepts that the Panel can be asked to clarify (Reply 13), and, as a fallback, asks only to limit the case to the unsubmitted items (Reply 17).
 3. **What the Award didn't decide** (2 min; most of it on the windows; see § 4A).
@@ -75,11 +75,12 @@ The Judge will have read the papers. Speak in short sentences; cite the Complain
      - The dining-room window was found damaged and left out as "from the prior claim." The 2020 payment covered one of its three sashes. That's coverage and offset, which is for the Court (¶¶ 37, 62; *Quade*).
      - The Complaint alleges one window, the garage's rear two-sash window behind the shed, was never inspected by anyone and appears nowhere in the appraisal record (¶ 38). A window no one looked at can't have been decided "by omission."
      - Defendant's reply says the Panel "inspected all windows" and found "zero damage to the siding" (Reply 13); neither is in the Award, which marks the siding "Hail" at $0 (Def. Ex. F; ¶ 50).
-     - The Award contains no itemization and no description of the damage, which the statute and the Policy require (Minn. Stat. § 65A.01, subd. 3; Def. Ex. A at FIE 0031; ¶¶ 60–61).
+     - The Award contains no itemization and no description of the damage, which the Policy requires: "a description of the damage and extent of damage for each item of property" (Def. Ex. A at FIE 0031; ¶¶ 60–61).
      - Close: "Defendant has to add facts to the Award to make it cover every window. You don't need to decide today who's right about the other windows, only that the Award doesn't answer it on its face. That's enough to deny the motion, and both sides agree clarification is available."
 4. **Causation is disputed** (1 min). Defendant's engineer says the other dents are old and the most recent hail was in 2020. The Award itself found hail on July 13, 2024 ("Loss Date: 7/13/2024"; "Loss Cause: Hail"). Defendant's 2020 inspection found dents on only two window units; downspouts replaced after 2021 are dented. On this motion the Complaint controls (¶¶ 20, 22(c), 23, 32; Def. Ex. F).
 5. **Count III** (1 min). Clarification by the Panel survives *Oliver* (*Rymer*; *Blueberry Bowl*). Vacatur is a last resort, and its grounds are pleaded: exceeded authority, misfeasance in failing to itemize, and no opportunity to be heard (¶¶ 31, 37, 60–62, 66).
-6. **If summary judgment, it's premature** (30 sec). Material facts are disputed (Questions file Q4); Defendant offers no testimony from any Panel member; discovery closes March 15; Rule 56.04.
+6. **Summary judgment: not on this record** (30 sec). Defendant's reply now agrees the motion need not be converted, and asks that if it were, both sides get a further hearing with "reasonable opportunity to present all pertinent material" (Reply 16). Hold it to that: decide on the pleadings and exclude Exs. E and G–L. (Ex. M is the email ¶ 39 describes; don't object to it: § 6.4a.) If the Court converts anyway, it can't be decided today: material facts are disputed (Questions Q4); Defendant's key fact, that the Panel "inspected all windows," has no affidavit or source (Reply 13; D24); Defendant offers no testimony from any Panel member; discovery closes March 15; Rule 56.04.
+   - *Say:* "Defendant now agrees the motion shouldn't be converted, and that if it were, both sides would need a further hearing to present their material (Reply 16). So we ask the Court to decide it on the pleadings and set aside Exhibits E and G through L. If the Court converts, the disputed facts and Rule 56.04 call for denial or a continuance."
 7. **Stay** (30 sec). No good-cause showing under Rule 26.03. Plaintiffs withdrew 82 of 141 requests for admission and asked to compel only 15, which the Court ordered. Defendant is pursuing its own discovery and subpoenaed the Panel's files. **Then, on Defendant's reply:** "Defendant now says it isn't seeking a protective order under Rule 26.03. But a stay of discovery is a protective order; Rule 26.03 lists 'that the discovery not be had.' Rules 1 and 26.02(b) describe proportionality, not a power to stop discovery. And the Award addressed two windows, not $310,000." (Don't raise the conferral-certification point unless the current Rule 26.03 text has been checked.) **Then one sentence on Reply n.6** ("ordered" vs. "agreed"): "The Court ruled on the record on November 19 and said no written order would issue because the conference was recorded; our papers used 'ordered' in that sense." Full script: § 7, "If Defendant says the Court never ordered the 15 RFAs."
 8. **Close** (10 sec). Repeat the ask.
 
@@ -96,7 +97,7 @@ These five matter most. Answer each in one or two sentences, inside the Complain
    His report is before the Court because the Complaint refers to it, but that doesn't make his conclusions true; the Complaint disputes them with pleaded facts. Defendant's own 2020 inspection found dents on only two window units; downspouts replaced after September 2021 are dented; and the Award itself found hail on July 13, 2024 ("Loss Date: 7/13/2024"; "Loss Cause: Hail"), the opposite of his statement that the most recent hail was in 2020. *(Brief I.C; Legal Standard A; Compl. ¶¶ 20, 22(c), 23, 32, 48–49; Def. Ex. F.)*
 
 3. **"Where is the fraud or misfeasance *Mork* requires?"** *(Q17)*
-   Three grounds are pleaded with specific facts: (1) the Panel exceeded its authority by leaving out the dining-room window on a prior-payment ground, a coverage question; (2) misfeasance: the statute and the Policy required the Panel to state value and loss for each item and describe the damage, and it did neither; (3) no opportunity to be heard: Plaintiffs asked to communicate with the Panel and were never given the chance. Proof follows discovery, because the Panel's files aren't in our hands. *(Brief II.D; Compl. ¶¶ 31, 33–34, 37, 60–62, 66.)*
+   Three grounds are pleaded with specific facts: (1) the Panel exceeded its authority by leaving out the dining-room window on a prior-payment ground, a coverage question; (2) misfeasance: the Policy required the Panel to state value and loss for each item and describe the damage (FIE 0031), and it did neither; (3) no opportunity to be heard: Plaintiffs asked to communicate with the Panel and were never given the chance. Proof follows discovery, because the Panel's files aren't in our hands. *(Brief II.D; Compl. ¶¶ 31, 33–34, 37, 60–62, 66.)*
 
 4. **"Your own appraiser signed it. Did you sign the Demand and Exhibit E?"** *(Q19–20; full treatment in § 6)*
    "I signed them" (plus one sentence from § 6.5), then: "But neither changes the issues before the Court. The Demand lists three items, so the Panel was asked about three items. The Award decides only what it decided. Each appraiser must be independent (Def. Ex. A at FIE 0031), so his signature isn't our concession. And the Policy says coverage 'may not be determined' in appraisal. Our brief doesn't depend on who selected the appraiser." Don't defend who selected Foster: the Demand says "We have selected John Foster as our appraiser" over Bill's signature (§ 6.1).
@@ -139,7 +140,7 @@ Four facts from the Complaint (opening item 3):
 > "The Award doesn't mention the dining-room window at all. The 'prior claim' reason comes from Defendant's own email relaying an appraiser's position (¶¶ 37, 62), and the Complaint alleges it was Defendant's own appraiser who documented that window as damaged (¶ 62). That appraiser didn't sign the Award (Def. Ex. F). Defendant concedes the damage was documented. The window has three sashes; the Complaint alleges the 2020 claim paid for one, and the other two have new dents from July 13, 2024 that were never evaluated or paid (¶ 37). Whether a payment for one sash bars the other two is coverage and offset, which is for the Court. And 'never replaced' is outside the pleadings."
 
 - *Why it works:* (1) "The panel determined" isn't in the Award; the only source is Defendant's 9/19/2025 email relaying an appraiser's position (¶ 37). Per ¶ 62, that was Defendant's own appraiser, who didn't sign the Award (Def. Ex. F); one appraiser's view relayed by a party isn't a Panel determination. (2) Defendant concedes the damage was "documented"; the dispute is whether all of it is from the prior claim, and the Award doesn't say which sashes it treated as previously paid or whether it looked at the 2024 damage on the others (¶ 62). (3) Prior payment is coverage and offset, for the Court (*Quade*; Policy: coverage "may not be determined" in appraisal). (4) Defendant itself first described an awarded window as "in the dining room," then called it a mistake (¶ 36). (5) "Never replaced" is outside the pleadings; even if true, it concerns the one sash paid in 2020, not the two never paid. Don't confirm or deny it.
-- *Cautions:* cite Def. Ex. F for the signatures, not ¶ 31 (¶ 31 also contains "did not select"); say "the Complaint alleges" for the one-sash point (¶ 37 is on information and belief); rest on the Policy, not § 65A.01 (¶ 62 cites § 65A.01, weaker after *Josie*).
+- *Cautions:* cite Def. Ex. F for the signatures, not ¶ 31 (¶ 31 also contains "did not select"); say "the Complaint alleges" for the one-sash point (¶ 37 is on information and belief); rest on the Policy, not § 65A.01 (¶ 62 cites § 65A.01, which Defendant disputes).
 
 ### 4A.3 Clarification: two options (Bill to decide before 1/6)
 Defendant offers clarification (Reply 13), so the Judge may simply order it. It cuts both ways: "we inspected every window and found no hail on the others" ends most of the window claim; "prior claim," "cosmetic," or "didn't inspect" turns those windows into coverage questions for the Court.
@@ -173,7 +174,7 @@ Defendant offers clarification (Reply 13), so the Judge may simply order it. It 
 
 ## 5. Must every disputed item be submitted to appraisal? (Key question 5 in depth)
 
-**Why it matters.** Defendant doesn't argue this, but its Statement of Facts asserts that Plaintiffs "were required by the Policy to identify any issues in dispute" (Def. Mem. 5), and it notes that Plaintiffs' retainer form described a presentation of "the specific items in dispute" (Def. Mem. 3, Ex. E). Our brief answered the first point (Argument I.A), so Defendant may respond in its reply, and the Judge may ask. If the Judge accepts it, the downspouts, flashing and screen look forfeited. Research done 12/27/2026.
+**Why it matters.** Defendant's reply now argues it: Plaintiffs "failed to include those items in their Demand," and appraisal "is generally understood to be a condition precedent to suit" (Reply 5, citing *Quade*, *Levine*). Its memorandum's Statement of Facts also asserts that Plaintiffs "were required by the Policy to identify any issues in dispute" (Def. Mem. 5), and it notes that Plaintiffs' retainer form described a presentation of "the specific items in dispute" (Def. Mem. 3, Ex. E). Our brief answered the first point (Argument I.A), so Defendant may respond in its reply, and the Judge may ask. If the Judge accepts it, the downspouts, flashing and screen look forfeited. Research done 12/27/2026.
 
 ### 5.1 What to say (short)
 
@@ -193,7 +194,7 @@ This sentence is in a referenced exhibit, so it's safe to use on the pleadings. 
 
 | Source | What it says | Use |
 |---|---|---|
-| Minn. Stat. § 65A.01, subd. 3 (appraisal) | Appraisal begins on the written demand of either party when they fail to agree on value or amount of loss; the appraisers state value and loss for each item; only an award "so itemized" determines the loss. No forfeiture of items not demanded. | The statute sets a procedure, not an all-or-nothing rule. |
+| Minn. Stat. § 65A.01, subd. 3 (appraisal) | Appraisal begins on the written demand of either party when they fail to agree on value or amount of loss; the appraisers state value and loss for each item; only an award "so itemized" determines the loss. No forfeiture of items not demanded. | The statute sets a procedure, not an all-or-nothing rule. Defendant disputes that § 65A.01 governs hail appraisals (Reply 11); rely on the Policy row. |
 | Policy, Condition 10 (Def. Ex. A at FIE 0030–0031) | "If you and we fail to agree on the actual cash value, amount of loss or damage or the cost of repair or replacement of the loss or damage, either one may make a written demand for appraisal." | "May," and "either one": permissive. Nothing about listing all items. |
 | Same clause, last sentence | Coverage "may not be determined under this provision." | The Policy itself keeps coverage out of appraisal. |
 | Defendant's memorandum (Def. Mem. 5) | Says the Policy "required" Plaintiffs to identify all issues. | No such words in Condition 10. Our brief (Argument I.A) already says so. |
@@ -202,7 +203,7 @@ This sentence is in a referenced exhibit, so it's safe to use on the pleadings. 
 
 - ***Quade v. Secura Ins.*, 814 N.W.2d 703 (Minn. 2012)** (in the brief). The scope of appraisal is limited to damage questions; liability and coverage questions are for the courts.
 - ***Townhomes of Lake Valentine Ass'n v. Country Mut. Ins. Co.*, No. 24-1840 (JRT/DLM) (D. Minn. Dec. 31, 2025)** (**not in the brief**). The award said "Appraisal Panel did not Appraise Code." The court held that note didn't make the code question final and let the insured litigate it as a coverage question; the factual disputes needed discovery. Closest recent analog to "the Panel never decided these items." **Verify from the opinion before citing.** Mention only if the Judge asks for authority or Defendant cites *Creekwood*.
-- ***Ariel* [full name to verify] *v. State Farm*, No. A24-0604 (Minn. App. Dec. 16, 2024) (precedential)** (**not in the brief**). An insured's demand for appraisal is not a "suit or action," so the Policy's two-year suit limit doesn't bar a later appraisal demand (on the facts there). Supports "either party can still demand appraisal of those items." **Verify the full case name, cite and holding before using.**
+- ***Ariel* [full name to verify] *v. State Farm*, No. A24-0604 (Minn. App. Dec. 16, 2024) (precedential)** (**not in the brief**). An insured's demand for appraisal is not a "suit or action," so the Policy's two-year suit limit doesn't bar a later appraisal demand (on the facts there). Supports "either party can still demand appraisal of those items." **Verify the full case name, cite and holding before using.** Don't use it on any timing point.
 
 ### 5.4 What Defendant may cite, and the answers
 
@@ -211,6 +212,12 @@ This sentence is in a referenced exhibit, so it's safe to use on the pleadings. 
 | ***Creekwood Rental Townhomes, LLC v. Kiln Underwriting Ltd.*, No. 10-2179 (JRT/JJK), Doc. 278 (D. Minn. Mar. 31, 2014)** | Read "either may make written demand for an appraisal of the loss" to mean one appraisal per loss; insureds must raise all claimed damages at that proceeding; denied a second appraisal. | (1) There the insureds **presented** the items to the panel, offered almost no evidence, lost, and then wanted a do-over. Ours were **never submitted**; Defendant itself calls the Demand "three items." (2) The court expressly left harder cases open. (3) It recognized coverage questions are for the court (*Quade*). (4) A federal trial-court decision; not binding. (5) We aren't asking for a second appraisal; we ask the Court to decide coverage for items the Award never reached. |
 | **Defendant's retainer-form point** (Def. Mem. 3; Ex. E: the representative's presentation would include "documentation detailing the specific items in dispute") | Implies Plaintiffs undertook to present every disputed item. | The form describes what a representative would present; it doesn't waive the right to recover for items that weren't submitted. The Policy keeps coverage out of appraisal anyway ("may not be determined under this provision," FIE 0031). And we've asked the Court to disregard Ex. E. |
 | ***Chandos v. American Fire Ins.*** (19th-century case, apparently Wisconsin) | Items left off the insured's schedule; omission was "the fault of the assured"; the award wasn't set aside for omitting them. | Not Minnesota. It addressed only whether to **set aside** the award for omitting items, not whether the insured lost the right to recover for them. We don't ask to set aside the Award for omitting the downspouts. |
+
+### 5.4a "Appraisal is a condition precedent to suit" (Reply 5)
+
+> "A condition precedent applies when a party demands appraisal. The Policy says 'either one may make a written demand' (FIE 0030). Neither party demanded appraisal of these items; Defendant could have, and still can. And coverage for them 'may not be determined' in appraisal at all (FIE 0031). It's no reason to dismiss."
+
+- Don't cite any statute for this; rest on the Policy. (Questions D32.)
 
 ### 5.5 Do not
 
@@ -260,7 +267,7 @@ This sentence is in a referenced exhibit, so it's safe to use on the pleadings. 
 
 ### 6.4a Defendant's reply on Ex. E and Ex. M (Reply 14–15; Baskfield Reply Aff.)
 - **Ex. E, argued through ¶¶ 30–31:** "¶ 31 refers to the appraiser being retained through Pure, not to this form. Even if considered, the form describes a presentation, not a waiver; we asked to communicate with the Panel and were never allowed (¶ 66)."
-- **Ex. M (Bill's 10/21/2025 email; offered only if the motion converts):** ask that it be excluded with Exs. E and G–L, citing Defendant's own statement that the motion need not be converted (Reply 16). If used anyway: "The same email says almost all the windows were damaged and asks why they aren't covered. It shows we disputed the omissions from the start."
+- **Ex. M (Bill's 10/21/2025 email; offered only if the motion converts):** don't ask to exclude it. Complaint ¶ 39 describes that exchange ("when Plaintiffs asked Defendant in writing why most of their damaged windows were not covered, Defendant replied: '… contact your appraiser …'"), so it's arguably referenced in the Complaint, and it helps us. If it comes up: "Ex. M is the email ¶ 39 describes, and we don't object to it. It shows we asked why most windows weren't covered, and Defendant told us to ask our appraiser."
 - **Don't read Ex. M's subject line aloud:** it shows the full claim number.
 
 ### 6.5 Bill to fill in (in your own words; only what is true; one or two sentences each)
@@ -303,11 +310,11 @@ This sentence is in a referenced exhibit, so it's safe to use on the pleadings. 
 - *Clover Leaf* (dropped from the brief 12/22).
 - Defendant's unmasked policy and claim numbers in its exhibits. Don't read them aloud.
 - Themes from Defendant's productions (packages sent to the Panel, the 9/4/2025 transmittal, the 2020 photo log). They're deposition material, not hearing material. See the archive file, § 4.
-- **Timing issues (added 12/31; see the § 65A.26 / *Josie* item below):** the Complaint's Prayer (g) theory that § 65A.26 covers only standalone hail policies; the one-year hail suit limit; relation-back of the 7/20/2026 refiling; the Policy's "Conflict of Terms" clause; Minn. R. 2700.0300.
+- **Timing issues:** the one-year hail suit limit; the Prayer (g) theory about standalone hail policies; relation-back of the 7/20/2026 refiling; the Policy's Conflict of Terms clause; Minn. R. 2700.0300. (See the § 65A.26 item below.)
 
-**If the reply attaches new evidence** (for example, from the Panel's files or a Panel declaration): object that it's improper in reply (Gen. R. Prac. 115.03(c); brief V.B), and ask that it be struck or that Plaintiffs get time to respond. If it's a Panel member's declaration, note that *Rymer* treats panel testimony as relevant to wrongdoing, which makes the depositions more necessary, not less.
+**If the reply attaches new evidence.** The reply attached only Ex. M (see § 6.4a), not Panel files. Keep this for hearing day (for example, from the Panel's files or a Panel declaration): object that it's improper in reply (Gen. R. Prac. 115.03(c); brief V.B), and ask that it be struck or that Plaintiffs get time to respond. If it's a Panel member's declaration, note that *Rymer* treats panel testimony as relevant to wrongdoing, which makes the depositions more necessary, not less.
 
-**If the Judge seems inclined to consider Ex. E or Exs. G–L on the merits (conversion to summary judgment).**
+**If the Judge seems inclined to consider Ex. E or Exs. G–L on the merits (conversion to summary judgment).** *Reply update:* Defendant agrees the motion need not be converted (Reply 16). Ask to exclude Exs. E and G–L only; don't object to Ex. M (the email ¶ 39 describes; § 6.4a).
 - *What's happening:* Defendant asked, in the alternative, that "to the extent matters outside of the pleadings are put forth and not excluded by the court," the motion be treated as summary judgment and granted (Def. Mem. 1). Under Rule 12.03, if the Court considers material outside the pleadings and doesn't exclude it, the motion "shall be treated as one for summary judgment." Ex. E (retainer) and Exs. G–L (our discovery and conferral emails) are outside the pleadings; Defendant filed them itself.
 - *Signs:* the Judge asks about the retainer's contents, who selected or paid the appraiser, or the volume of our discovery as it bears on the merits (not the stay).
 - *What to say:* "We ask the Court to exclude Exhibits E and G through L and decide the motion under Rule 12.03, as our brief requests. If the Court does consider them, then under Rule 12.03 Plaintiffs are entitled to a reasonable opportunity to present material under Rule 56. Our Rule 56.04 declaration explains why that requires discovery: the Panel's files and the depositions haven't been obtained, and discovery runs until March 15."
@@ -355,7 +362,7 @@ Never say the Panel members will "explain" the Award.
 *The Complaint:* ¶ 66 asks the Court to vacate the Award under *Mork* "on the ground of misfeasance or wrongdoing in the conduct of the appraisal," and lists: "the umpire produced no report, estimate, or methodology"; "the award on its face fails the statute's itemization command"; "Plaintiffs' appraiser was selected by a contractor rather than by Plaintiffs"; and "Plaintiffs requested to communicate with the appraisal panel before the appraisal but were never afforded any opportunity to do so."
 
 *What to say (about 30 seconds):*
-> "Respectfully, the Complaint does allege it. Paragraph 66 pleads 'misfeasance or wrongdoing in the conduct of the appraisal,' in those words, and lists the facts. Our brief, pages 15 and 16, organizes them into three grounds: the Panel exceeded its authority by leaving out a window on a coverage ground; misfeasance, because it didn't itemize or describe the damage as the statute and the Policy require; and no opportunity to be heard. Proof comes from discovery, because the Panel's files aren't in our hands."
+> "Respectfully, the Complaint does allege it. Paragraph 66 pleads 'misfeasance or wrongdoing in the conduct of the appraisal,' in those words, and lists the facts. Our brief, pages 15 and 16, organizes them into three grounds: the Panel exceeded its authority by leaving out a window on a coverage ground; misfeasance, because it didn't itemize or describe the damage as the Policy requires; and no opportunity to be heard. Proof comes from discovery, because the Panel's files aren't in our hands."
 
 *Follow-ups:*
 - *"Mork requires 'clear allegations and proof.'"* "The allegations are clear and specific. Proof is what discovery is for: the umpire produced no report, and Defendant told us to ask our appraiser why windows were left out (¶¶ 34, 39)." *(Brief II.D, p. 16.)*
@@ -410,6 +417,7 @@ Never say the Panel members will "explain" the Award.
 
 *Cautions:*
 - **Don't claim the 8/13 report itself listed the downspouts.** Not pleaded; ¶ 22(a) says "reported as damaged" with no date, and Answer ¶ 14 says Bill told Hancock to inspect only the leaking windows.
+- **If Defendant cites Reply n.2 (Prieve's scope wasn't "windows only"):** "The Complaint pleads it (¶ 22(a)). The report's own stated scope was 'to evaluate the condition of windows in the home as relates to hail' (¶ 38), and ¶ 22(a) alleges it then opined on siding anyway." Don't argue it further.
 - **Don't raise "notice."** Defendant hasn't argued late notice. If it does: its own engineer photographed the items in October 2024 (¶ 17), and it's a fact question.
 - **Don't defend the engineer's other findings.** Answer Prieve's "not hail" with the Award's "Loss Cause: Hail" (D19).
 
@@ -444,31 +452,33 @@ Never say the Panel members will "explain" the Award.
 1. **No source.** No cite to the Award, an affidavit or the Complaint; counsel's statement isn't evidence. It also contradicts Defendant's "neither party presented matters outside of the pleadings" (Reply 16).
 2. **"Zero damage to the siding" contradicts the Award's face.** "Siding & Paint" is marked "Hail" in the Causation column at $0 (Def. Ex. F; ¶ 50). The Award records hail and pays nothing, without saying why; that's ambiguity, not "zero damage."
 3. **"Hail damage to two windows" contradicts ¶ 37.** Per Defendant's own 9/19/2025 transmittal, the appraiser documented damage to the dining-room window and excluded it as "from the prior claim."
-   - **"Inspected all windows" contradicts ¶ 38:** the Complaint alleges the garage's rear two-sash window behind the shed was never inspected by anyone and appears nowhere in the appraisal record (information and belief: say "the Complaint alleges"). Add to the script after the ¶ 37 sentence: "And the Complaint alleges one window was never inspected by anyone (¶ 38)."
+   - **"Inspected all windows" contradicts ¶ 38:** the Complaint alleges the garage's rear two-sash window behind the shed was never inspected by anyone and appears nowhere in the appraisal record (information and belief: say "the Complaint alleges"). (In the script below.)
 4. **It contradicts Defendant's own conduct:** it couldn't describe the two awarded windows consistently (¶ 36); the umpire produced no report (¶ 34); it told Plaintiffs to ask their own appraiser why windows were left out (¶ 39).
 5. **How would Defendant know?** (For later: discovery.) No umpire report; Defendant's appraiser Tomes didn't sign; the form calls deliberations confidential. The basis for this statement is a fair interrogatory or RFA, and any communication with Tomes or Roos is discoverable. Don't raise this at the hearing.
 6. **It proves our point.** Defendant must add a fact the Award doesn't contain. That's disputed fact no. 1 (Questions Q4), and it can't be resolved on the pleadings.
 
-> "That sentence isn't in the Award, the Complaint, or any affidavit. It's counsel's statement. The Award names two windows by code and is silent on the rest. It marks the siding 'Hail' at zero dollars, which isn't 'zero damage' (¶ 50). And Defendant itself relayed that the appraiser found damage to the dining-room window and left it out on a prior-claim theory (¶ 37). Defendant has to add facts to the Award to make it cover every window. That's the dispute, and it can't be resolved on the pleadings."
+> "That sentence isn't in the Award, the Complaint, or any affidavit. It's counsel's statement. The Award names two windows by code and is silent on the rest. It marks the siding 'Hail' at zero dollars, which isn't 'zero damage' (¶ 50). And Defendant itself relayed that the appraiser found damage to the dining-room window and left it out on a prior-claim theory (¶ 37). And the Complaint alleges one window was never inspected by anyone (¶ 38). Defendant has to add facts to the Award to make it cover every window. That's the dispute, and it can't be resolved on the pleadings."
 
 *Cautions:*
 - **Don't say Defendant made it up or talked to the Panel.** Say "Defendant cites nothing for it."
 - **Don't cite ¶ 31 for the siding point** (it also contains "did not select"); cite ¶ 50 and Def. Ex. F.
 - **Don't argue the siding deserved money.** We don't attack the amount; the point is the Award records hail and pays $0 without saying why.
 
-**§ 65A.26 and *Josie* (added 12/31/2026; full analysis: `LegalReferences/65A26_Josie_Analysis_2026-12-31.md`).** *Josie v. State Farm*, No. A26-0580 (Minn. App. Dec. 7, 2026) (precedential), holds that a single-premium, multi-peril policy covering hail is subject to § 65A.26 for the hail peril; § 65A.01 governs only fire (*Henning Nelson*). *Chiqui v. State Farm*, No. A26-0581 (Minn. App. Dec. 28, 2026) (nonprecedential) applies it and rejects Minn. R. 2700.0300 for hail. Consequences: the Complaint's standalone-hail theory (Prayer (g)) is contrary to precedent; § 65A.01's "so itemized" language likely doesn't govern this Award; and § 65A.26's one-year suit limit is a latent risk. Petition for review of *Josie* reportedly due about 1/6/2027; check whether one was filed.
+**§ 65A.26 (added 12/31/2026; research: `LegalReferences/65A26_Analysis_2026-12-31.md`; don't bring that file to the hearing).** Defendant's memorandum doesn't mention § 65A.26. The reply cites it only for appraisal and itemization (Reply 6, 8, 11; its sole case is *Orient Ins. Co. v. Skellet*, 1928) and says nothing about timeliness. **Don't be the one to connect § 65A.26 to limitations.**
 
-*If the Judge asks which statute governs:*
-> "After the Court of Appeals' *Josie* decision last month, § 65A.26 applies to the hail peril in a multi-peril policy. Our itemization point rests on the Policy's own appraisal clause, which requires a description of the damage for each item, and which Defendant quotes. Limitations isn't raised in this motion or pleaded in the Answer."
+*If the Judge or Defendant asks which statute governs:*
+> "Defendant says § 65A.26. The Court doesn't need to decide that today: the Policy's own appraisal clause requires the appraisers to describe the damage for each item (FIE 0031), Defendant quotes that clause, and the Award doesn't do it. That's true under either statute."
 
-- **Lead itemization with the Policy** (Def. Ex. A at FIE 0031: "a description of the damage and extent of damage for each item of property"), not § 65A.01. If asked about the brief's § 65A.01 citations (pp. 11, 13, 15): "The Policy's clause applies either way, and Defendant quotes it."
-- **Don't deny *Josie*** if the Judge knows it. Candor protects credibility on everything else.
-- **Don't raise:** the standalone-hail theory; limitations; relation-back; the Conflict of Terms clause; the Commerce rule.
+*Only if the Judge raises recent appellate authority on § 65A.26, or limitations:*
+> "Yes, Your Honor. Our point rests on the Policy's clause either way, and limitations isn't raised in this motion or pleaded in the Answer."
+
+- **Lead itemization with the Policy** (FIE 0031), not § 65A.01. If asked about the brief's § 65A.01 citations (pp. 11, 13, 15): "The Policy's clause applies either way, and Defendant quotes it."
+- Never deny authority the Judge mentions; answer truthfully and return to the Policy.
 
 *In reserve, only if Defendant argues limitations (now or by a motion to amend its Answer):*
 1. **Not pleaded.** Limitations is an affirmative defense; the Answer raises only jurisdiction/failure to state a claim and the binding Award.
-2. **A more generous term isn't a "conflict."** The Policy gives two years for every Section I loss (Def. Ex. A, Condition 13); it has no hail exception (MN080 sets a 365-day *notice* deadline, not a suit deadline). The one-year limit protects insurers; an ambiguity in the insurer's own form is construed against it. *Josie* and *Chiqui* involved policies that themselves had a one-year hail clause and don't decide this question.
-3. **Waiver and estoppel (¶¶ 28–29):** Plaintiffs told Defendant in July 2025 they understood the only deadline was the Policy's two years; no one corrected it; Defendant then took part in the appraisal after the one-year mark. *Josie* n.5 rejected an insured's *mistaken* belief; Plaintiffs' belief matched the written Policy.
+2. **A more generous term isn't a "conflict."** The Policy gives two years for every Section I loss (Def. Ex. A, Condition 13) with no hail exception (MN080 sets a 365-day *notice* deadline, not a suit deadline). The one-year limit protects insurers; an ambiguity in the insurer's own form is construed against it. The recent decisions involved policies that themselves had a one-year hail clause.
+3. **Waiver and estoppel (¶¶ 28–29):** Plaintiffs told Defendant in July 2025 they understood the only deadline was the Policy's two years; no one corrected it; Defendant then took part in the appraisal after the one-year mark. Plaintiffs' understanding matched the written Policy.
 - These are arguments, not certainties. Consider a one-time consult with a Minnesota insurance-coverage attorney.
 
 **If Defendant points to caulking on the windows (Prieve Conclusion 3, Def. Ex. C at FIE 0686).** Prieve says "many windows have various applications of caulking at exterior sashes and frames consistent with past attempts to prevent water entry," that staining is "consistent with long term aging and deterioration," and that the leaks "relate to wear and tear and aging of units." His window-by-window text (full report, FIE 1034–1036; captions A-62, A-87, A-144, A-169, A-191, A-202, A-203) notes exterior caulk on most window groups. It goes to the **leaks**, not the **dents**, and ties into Defendant's "they reported water damage" narrative (D18).
@@ -533,10 +543,10 @@ Answer briefly; don't apologize at length.
 |---|---|---|
 | 1 | Fill in the § 6.5 blanks (Demand and retainer signatures), in your own words | 1/2 |
 | 2 | Decide who argues and who tracks documents | 1/2 |
-| 3 | Read Defendant's reply; update the questions file | Done 12/30–12/31 (D17–D30; `FIE_Reply_Analysis_2026-12-30.md`) |
+| 3 | Read Defendant's reply; update the questions file | Done 12/30–1/1 (D17–D32; `FIE_Reply_Analysis_2026-12-30.md`) |
 | 4 | Confirm courtroom and in-person or remote | 1/2 |
-| 5 | Confirm the Google Drive production link | 12/30 |
+| 5 | Confirm the Google Drive production link | **Overdue** (was 12/30) |
 | 6 | Print and tab two sets (§ 1), including the reply, reply affidavit and Ex. M; tab reply pp. 6, 13, 16, 17 | 1/5 |
 | 7 | Rehearse the opening twice and the five questions once | 1/5 |
 | 8 | Verify *Creekwood*, *Townhomes of Lake Valentine* and *Ariel* from the opinions (§ 5); have the pages ready | 1/4 |
-| 9 | Check whether a petition for review of *Josie* (A26-0580) was filed; consider a one-time consult with a Minnesota insurance-coverage attorney on the § 65A.26 limitations risk (§ 7) | 1/5 |
+| 9 | Check the status of the § 65A.26 appellate question (see the `LegalReferences` analysis); consider a one-time consult with a Minnesota insurance-coverage attorney on the limitations risk (§ 7) | 1/5 |
